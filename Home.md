@@ -16,9 +16,9 @@
 * [ ] Choose One
 * [ ] Tracking
 * [ ] Rewrite hero powers
-** [ ] Passive hero powers
-** [ ] Autocast
-** [ ] Exhaustion
-** [ ] Activate instead of Play
+ * [ ] Passive hero powers
+ * [ ] Autocast
+ * [ ] Exhaustion
+ * [ ] Activate instead of Play
 * [ ] Better test suite
 
