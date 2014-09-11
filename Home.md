@@ -15,6 +15,7 @@
 * [ ] Spell Power
 * [ ] Choose One
 * [ ] Tracking
+* [ ] Polymorph
 * [ ] Rewrite hero powers
  * [ ] Passive hero powers
  * [ ] Autocast
