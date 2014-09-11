@@ -5,6 +5,7 @@
 * [ ] Events (Knife Juggler, Berserkers, Raise Dead, etc)
 * [ ] Ticks (Sylvanas, Ragnaros+Heal, ...) / SETASIDE
 * [ ] Kel Thuzad / Turn graveyard
+* [ ] Dynamic values buffs
 * [ ] Combos + Van Cleef
 * [ ] Attack exhaustion, Windfury
 * [ ] Transcendance, Chromatic, Taunt
