@@ -17,6 +17,7 @@
 * [ ] Choose One
 * [ ] Tracking
 * [ ] Polymorph
+* [ ] Summon minion at index
 * [ ] Rewrite hero powers
  * [ ] Passive hero powers
  * [ ] Autocast
