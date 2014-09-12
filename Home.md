@@ -17,7 +17,7 @@
 * [ ] Choose One
 * [ ] Tracking (SETASIDE)
 * [ ] Morph tag
-* [ ] Adjacent auras
+* [x] Adjacent auras
 * [ ] Summon minion at index (Manual and Onyxia)
 * [ ] Proper mulligan support
 * [x] Rewrite hero powers
