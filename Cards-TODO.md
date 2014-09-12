@@ -4,7 +4,8 @@
 * [ ] Power Overwhelming
 * [ ] Sense Demons
 * [ ] Hunter's Mark
-* [ ] Explosive Shot
+* [x] Explosive Shot
+* [ ] Tracking
 * [ ] Far Sight
 
 #### Minions
