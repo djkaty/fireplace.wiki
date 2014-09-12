@@ -3,7 +3,7 @@
 
 #### TODO
 * [ ] Events (Knife Juggler, Berserkers, Raise Dead, etc)
-* [ ] Ticks (Sylvanas, Ragnaros+Heal, ...) / SETASIDE
+* [ ] Ticks (Sylvanas, Ragnaros+Heal, ...)
 * [ ] Kel Thuzad / Turn graveyard
 * [ ] Dynamic values buffs
 * [ ] Combos + Van Cleef
@@ -15,13 +15,14 @@
 * [ ] Mind Control
 * [ ] Spell Power
 * [ ] Choose One
-* [ ] Tracking
-* [ ] Polymorph
-* [ ] Summon minion at index
-* [ ] Rewrite hero powers
+* [ ] Tracking (SETASIDE)
+* [ ] Morph tag
+* [ ] Adjacent auras
+* [ ] Summon minion at index (Manual and Onyxia)
+* [ ] Proper mulligan support
+* [x] Rewrite hero powers
  * [ ] Passive hero powers
  * [ ] Autocast
  * [ ] Exhaustion
- * [ ] Activate instead of Play
+ * [x] Activate instead of Play
 * [ ] Better test suite
-
