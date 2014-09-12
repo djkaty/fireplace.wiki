@@ -1,7 +1,7 @@
 #### Spells
 * [ ] Commanding Shout
 * [ ] Corruption
-* [ ] Power Overwhelming
+* [x] Power Overwhelming
 * [ ] Sense Demons
 * [ ] Hunter's Mark
 * [x] Explosive Shot
