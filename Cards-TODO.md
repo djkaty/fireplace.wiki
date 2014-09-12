@@ -5,7 +5,8 @@
 * [ ] Sense Demons
 * [ ] Hunter's Mark
 * [ ] Explosive Shot
+* [ ] Far Sight
 
 #### Minions
 * [ ] Unbound Elemental
-* [ ] Flametongue Totem
+* [x] Flametongue Totem
