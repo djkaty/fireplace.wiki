@@ -9,7 +9,7 @@
 * [x] Combo
 * [ ] Attack exhaustion, Windfury
 * [ ] Transcendance, Chromatic, Taunt
-* [ ] Frozen
+* [x] Frozen
 * [ ] Can't Attack
 * [ ] Silence
 * [x] Bounce
