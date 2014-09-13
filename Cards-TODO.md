@@ -19,6 +19,12 @@
 * [ ] Conceal
 * [ ] Headcrack
 
+##### Paladin
+* [ ] Humility
+* [ ] Blessed Champion
+* [ ] Equality
+* [ ] Avenging Wrath
+
 #### Minions
 * [ ] Unbound Elemental
 * [x] Flametongue Totem
