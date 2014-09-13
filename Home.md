@@ -6,12 +6,13 @@
 * [ ] Ticks (Sylvanas, Ragnaros+Heal, ...)
 * [ ] Kel Thuzad / Turn graveyard
 * [ ] Dynamic values buffs
-* [ ] Combos + Van Cleef
+* [x] Combo
 * [ ] Attack exhaustion, Windfury
 * [ ] Transcendance, Chromatic, Taunt
 * [ ] Frozen
 * [ ] Can't Attack
 * [ ] Silence
+* [x] Bounce
 * [ ] Mind Control
 * [ ] Spell Power
 * [ ] Choose One
