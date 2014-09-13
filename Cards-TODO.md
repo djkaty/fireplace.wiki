@@ -17,6 +17,7 @@
 * [ ] Shadowstep
 * [ ] Preparation
 * [ ] Conceal
+* [ ] Headcrack
 
 #### Minions
 * [ ] Unbound Elemental
