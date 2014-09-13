@@ -7,7 +7,11 @@
 * [x] Explosive Shot
 * [ ] Tracking
 * [ ] Far Sight
+* [ ] Betrayal
+* [ ] Shadowstep
+* [ ] Preparation
 
 #### Minions
 * [ ] Unbound Elemental
 * [x] Flametongue Totem
+* [ ] VanCleef
