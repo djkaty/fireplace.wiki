@@ -13,6 +13,7 @@
 * [ ] Can't Attack
 * [ ] Silence
 * [x] Bounce
+ * [ ] Destroy on full hand
 * [ ] Mind Control
 * [ ] Spell Power
 * [ ] Choose One
