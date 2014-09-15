@@ -7,7 +7,8 @@
 * [ ] Kel Thuzad / Turn graveyard
 * [ ] Dynamic values buffs
 * [x] Combo
-* [ ] Attack exhaustion, Windfury
+* [x] Max attacks per turn
+ * [x] Windfury
 * [ ] Transcendance, Chromatic, Taunt
 * [x] Frozen
 * [ ] Can't Attack
