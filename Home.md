@@ -16,7 +16,7 @@
 * [x] Bounce
  * [ ] Destroy on full hand
 * [ ] Poisonous
-* [ ] Mind Control
+* [x] Mind Control
 * [ ] Spell Power
 * [ ] Choose One
 * [ ] Tracking (SETASIDE)
