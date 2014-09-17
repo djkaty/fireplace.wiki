@@ -15,7 +15,7 @@
 * [ ] Silence
 * [x] Bounce
  * [ ] Destroy on full hand
-* [ ] Poisonous
+* [x] Poisonous
 * [x] Mind Control
 * [ ] Spell Power
 * [ ] Choose One
