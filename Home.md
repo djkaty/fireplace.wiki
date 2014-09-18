@@ -11,8 +11,8 @@
  * [x] Windfury
 * [ ] Transcendance, Chromatic, Taunt
 * [x] Frozen
-* [ ] Can't Attack
-* [ ] Silence
+* [x] Can't Attack
+* [x] Silence
 * [x] Bounce
  * [ ] Destroy on full hand
 * [x] Poisonous
