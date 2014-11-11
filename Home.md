@@ -27,6 +27,6 @@
 * [x] Rewrite hero powers
  * [ ] Passive hero powers
  * [ ] Autocast
- * [ ] Exhaustion
+ * [x] Exhaustion
  * [x] Activate instead of Play
 * [ ] Better test suite
