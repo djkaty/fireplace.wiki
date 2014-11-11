@@ -21,6 +21,7 @@
 * [ ] Choose One
 * [ ] Tracking (SETASIDE)
 * [ ] Morph tag
+* [ ] GameTag.JUST_PLAYED
 * [x] Adjacent auras
 * [ ] Summon minion at index (Manual and Onyxia)
 * [ ] Proper mulligan support
