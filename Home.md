@@ -6,6 +6,7 @@
 * [ ] Ticks (Sylvanas, Ragnaros+Heal, ...)
 * [ ] Kel Thuzad / Turn graveyard
 * [ ] Dynamic values buffs
+* [ ] NUM_TURNS_IN_PLAY
 * [x] Combo
 * [x] Max attacks per turn
  * [x] Windfury
