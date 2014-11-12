@@ -23,6 +23,7 @@
 * [ ] Tracking (SETASIDE)
 * [ ] Morph tag
 * [ ] GameTag.JUST_PLAYED
+* [ ] GameTag.LINKEDCARD / SETASIDE (Faceless Manipulator)
 * [x] Adjacent auras
 * [ ] Summon minion at index (Manual and Onyxia)
 * [ ] Proper mulligan support
