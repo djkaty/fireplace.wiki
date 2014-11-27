@@ -44,7 +44,7 @@
 * [ ] Azure Drake
 * [ ] Crazed Alchemist
 * [ ] Deathlord
-* [ ] Demolisher
+* [x] Demolisher
 * [ ] Gadgetzan Auctioneer
 * [ ] Knife Juggler
 * [ ] Lightwarden
