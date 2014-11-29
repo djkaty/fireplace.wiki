@@ -19,6 +19,7 @@
 * [x] Poisonous
 * [x] Mind Control
 * [ ] Spell Power
+ * [ ] GameTag.AFFECTED_BY_SPELL_POWER (Savagery)
 * [ ] Choose One
 * [ ] Tracking (SETASIDE)
 * [ ] Morph tag
