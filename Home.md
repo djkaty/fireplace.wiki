@@ -18,6 +18,7 @@
  * [x] Destroy on full hand
 * [x] Poisonous
 * [x] Mind Control
+* [ ] Enrage
 * [ ] Spell Power
  * [ ] GameTag.AFFECTED_BY_SPELL_POWER (Savagery)
 * [ ] Choose One
