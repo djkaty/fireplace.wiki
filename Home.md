@@ -2,7 +2,7 @@
 ### Hearthstone Simulator
 
 #### TODO
-* [ ] Events (Knife Juggler, Berserkers, Raise Dead, etc)
+* [x] Events (Knife Juggler, Berserkers, Raise Dead, etc)
 * [ ] Tests for Auctioneer spell ordering
 * [ ] Ticks (Sylvanas, Ragnaros+Heal, ...)
 * [ ] Kel Thuzad / Turn graveyard
