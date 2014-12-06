@@ -36,4 +36,4 @@
  * [ ] Autocast
  * [x] Exhaustion
  * [x] Activate instead of Play
-* [ ] Better test suite
+* [x] Better test suite
