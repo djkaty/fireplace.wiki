@@ -34,18 +34,18 @@
 * [ ] Frostwolf Warlord
 * [ ] Gurubashi Berserker
 * [ ] Mad Bomber
-* [ ] Mad Scientist
+* [x] Mad Scientist
 * [ ] Nerub'ar Weblord
 * [ ] Southsea Deckhand
-* [ ] Stoneskin Gargoyle
+* [x] Stoneskin Gargoyle
 * [ ] Undertaker
 * [ ] Venture Co. Mercenary
-* [ ] Alarm-o-Bot
+* [x] Alarm-o-Bot
 * [ ] Azure Drake
 * [ ] Crazed Alchemist
-* [ ] Deathlord
+* [x] Deathlord
 * [x] Demolisher
-* [ ] Gadgetzan Auctioneer
+* [x] Gadgetzan Auctioneer
 * [ ] Knife Juggler
 * [ ] Lightwarden
 * [ ] Mana Addict
@@ -57,7 +57,7 @@
 * [ ] Sunfury Protector
 * [ ] Twilight Drake
 * [ ] Violet Teacher
-* [ ] Wild Pyromancer
+* [x] Wild Pyromancer
 * [ ] Unbound Elemental
 * [x] Flametongue Totem
 * [ ] VanCleef
