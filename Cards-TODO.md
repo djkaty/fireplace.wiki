@@ -5,7 +5,7 @@
 ##### Warlock
 * [ ] Corruption
 * [x] Power Overwhelming
-* [ ] Sense Demons
+* [x] Sense Demons
 
 ##### Hunter
 * [ ] Hunter's Mark
@@ -30,9 +30,9 @@
 * [ ] Bloodsail Raider
 * [ ] Dread Corsair
 * [ ] Faerie Dragon
-* [ ] Flesheating Ghoul
-* [ ] Frostwolf Warlord
-* [ ] Gurubashi Berserker
+* [x] Flesheating Ghoul
+* [x] Frostwolf Warlord
+* [x] Gurubashi Berserker
 * [ ] Mad Bomber
 * [x] Mad Scientist
 * [ ] Nerub'ar Weblord
@@ -41,23 +41,23 @@
 * [x] Undertaker
 * [ ] Venture Co. Mercenary
 * [x] Alarm-o-Bot
-* [ ] Azure Drake
+* [x] Azure Drake
 * [ ] Crazed Alchemist
 * [x] Deathlord
 * [x] Demolisher
 * [x] Gadgetzan Auctioneer
-* [ ] Knife Juggler
+* [x] Knife Juggler
 * [ ] Lightwarden
-* [ ] Mana Addict
+* [x] Mana Addict
 * [ ] Mana Wraith
 * [ ] Murloc Tidecaller
 * [ ] Pint-Sized Summoner
 * [ ] Questing Adventurer
 * [ ] Secretkeeper
-* [ ] Sunfury Protector
+* [x] Sunfury Protector
 * [ ] Twilight Drake
 * [ ] Violet Teacher
 * [x] Wild Pyromancer
-* [ ] Unbound Elemental
+* [x] Unbound Elemental
 * [x] Flametongue Totem
 * [x] Edwin VanCleef
