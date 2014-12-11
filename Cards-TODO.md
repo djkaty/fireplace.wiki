@@ -38,7 +38,7 @@
 * [ ] Nerub'ar Weblord
 * [ ] Southsea Deckhand
 * [x] Stoneskin Gargoyle
-* [ ] Undertaker
+* [x] Undertaker
 * [ ] Venture Co. Mercenary
 * [x] Alarm-o-Bot
 * [ ] Azure Drake
@@ -60,4 +60,4 @@
 * [x] Wild Pyromancer
 * [ ] Unbound Elemental
 * [x] Flametongue Totem
-* [ ] VanCleef
+* [x] Edwin VanCleef
