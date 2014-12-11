@@ -26,7 +26,7 @@
 * [ ] Avenging Wrath
 
 #### Minions
-* [ ] Acolyte of Pain
+* [x] Acolyte of Pain
 * [ ] Bloodsail Raider
 * [ ] Dread Corsair
 * [ ] Faerie Dragon
