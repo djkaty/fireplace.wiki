@@ -47,10 +47,10 @@
 * [x] Demolisher
 * [x] Gadgetzan Auctioneer
 * [x] Knife Juggler
-* [ ] Lightwarden
+* [x] Lightwarden
 * [x] Mana Addict
 * [ ] Mana Wraith
-* [ ] Murloc Tidecaller
+* [x] Murloc Tidecaller
 * [ ] Pint-Sized Summoner
 * [ ] Questing Adventurer
 * [ ] Secretkeeper
