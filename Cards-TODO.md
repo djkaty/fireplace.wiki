@@ -27,37 +27,37 @@
 
 #### Minions
 * [x] Acolyte of Pain
-* [ ] Bloodsail Raider
-* [ ] Dread Corsair
-* [ ] Faerie Dragon
 * [x] Flesheating Ghoul
 * [x] Frostwolf Warlord
 * [x] Gurubashi Berserker
-* [ ] Mad Bomber
 * [x] Mad Scientist
-* [ ] Nerub'ar Weblord
-* [ ] Southsea Deckhand
 * [x] Stoneskin Gargoyle
 * [x] Undertaker
-* [ ] Venture Co. Mercenary
 * [x] Alarm-o-Bot
 * [x] Azure Drake
-* [ ] Crazed Alchemist
 * [x] Deathlord
 * [x] Demolisher
 * [x] Gadgetzan Auctioneer
 * [x] Knife Juggler
 * [x] Lightwarden
 * [x] Mana Addict
-* [ ] Mana Wraith
 * [x] Murloc Tidecaller
-* [ ] Pint-Sized Summoner
-* [ ] Questing Adventurer
-* [ ] Secretkeeper
+* [x] Questing Adventurer
 * [x] Sunfury Protector
-* [ ] Twilight Drake
-* [ ] Violet Teacher
+* [x] Twilight Drake
 * [x] Wild Pyromancer
 * [x] Unbound Elemental
 * [x] Flametongue Totem
 * [x] Edwin VanCleef
+* [ ] Violet Teacher
+* [ ] Dread Corsair
+* [ ] Secretkeeper
+* [ ] Bloodsail Raider
+* [ ] Southsea Deckhand
+* [ ] Faerie Dragon
+* [ ] Mad Bomber
+* [ ] Mana Wraith
+* [ ] Pint-Sized Summoner
+* [ ] Crazed Alchemist
+* [ ] Venture Co. Mercenary
+* [ ] Nerub'ar Weblord
