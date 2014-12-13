@@ -13,7 +13,7 @@
 * [ ] Tracking
 
 ##### Rogue
-* [ ] Betrayal
+* [x] Betrayal
 * [ ] Shadowstep
 * [ ] Preparation
 * [ ] Conceal
