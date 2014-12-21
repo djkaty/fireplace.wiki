@@ -52,6 +52,7 @@
 * [x] Aldor Peacekeeper
 * [x] Alarm-o-Bot
 * [x] Azure Drake
+* [x] Captain's Parrot
 * [x] Deathlord
 * [x] Demolisher
 * [x] Edwin VanCleef
@@ -66,6 +67,8 @@
 * [x] Mana Addict
 * [x] Murloc Tidecaller
 * [x] Questing Adventurer
+* [x] Secretkeeper
+* [x] Shade of Naxxramas
 * [x] Spellbreaker
 * [x] Stoneskin Gargoyle
 * [x] Sunfury Protector
@@ -77,7 +80,6 @@
 * [ ] Auchenai Soulpriest
 * [ ] Baron Rivendare
 * [ ] Bloodsail Raider
-* [ ] Captain's Parrot
 * [ ] Crazed Alchemist
 * [ ] Dread Corsair
 * [ ] Dread Infernal
@@ -98,8 +100,6 @@
 * [ ] Pint-Sized Summoner
 * [ ] Prophet Velen
 * [ ] Sea Giant
-* [ ] Secretkeeper
-* [ ] Shade of Naxxramas
 * [ ] Southsea Deckhand
 * [ ] Stalagg
 * [ ] Starving Buzzard
