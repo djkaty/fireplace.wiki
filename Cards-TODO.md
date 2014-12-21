@@ -34,9 +34,9 @@
 * [ ] Innervate
 
 ##### Paladin
-* [ ] Humility
+* [x] Humility
 * [ ] Blessed Champion
-* [ ] Equality
+* [x] Equality
 * [ ] Avenging Wrath
 * [ ] Blessing of Wisdom
 
@@ -47,6 +47,7 @@
 
 #### Minions
 * [x] Acolyte of Pain
+* [x] Aldor Peacekeeper
 * [x] Flesheating Ghoul
 * [x] Frostwolf Warlord
 * [x] Gurubashi Berserker
@@ -84,7 +85,6 @@
 * [ ] Pint-Sized Summoner
 * [ ] Summoning Portal
 * [ ] Crazed Alchemist
-* [ ] Aldor Peacekeeper
 * [ ] Ethereal Arcanist
 * [ ] Venture Co. Mercenary
 * [ ] Nerub'ar Weblord
