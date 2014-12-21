@@ -18,7 +18,7 @@
 * [ ] Arcane Missiles
 
 ##### Hunter
-* [ ] Hunter's Mark
+* [x] Hunter's Mark
 * [x] Explosive Shot
 * [ ] Tracking
 
