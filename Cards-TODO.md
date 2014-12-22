@@ -6,9 +6,9 @@
 * [ ] Hex
 
 ##### Warlock
-* [ ] Corruption
 * [x] Power Overwhelming
 * [x] Sense Demons
+* [ ] Corruption
 
 ##### Mage
 * [ ] Polymorph
@@ -35,17 +35,17 @@
 
 ##### Paladin
 * [x] Humility
-* [ ] Blessed Champion
 * [x] Equality
+* [ ] Blessed Champion
 * [ ] Avenging Wrath
 * [ ] Blessing of Wisdom
 
 ##### Priest
+* [x] Mass Dispel
 * [ ] Inner Fire
 * [ ] Divine Spirit
 * [ ] Shadow Madness
 * [ ] Shadowform
-* [ ] Mass Dispel
 
 #### Minions
 * [x] Acolyte of Pain
