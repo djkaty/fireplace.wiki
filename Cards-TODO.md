@@ -31,7 +31,7 @@
 ##### Druid
 * [ ] All Choose Ones
 * [ ] Poison Seeds
-* [ ] Innervate
+* [x] Innervate
 
 ##### Paladin
 * [x] Humility
@@ -52,6 +52,7 @@
 * [x] Aldor Peacekeeper
 * [x] Alarm-o-Bot
 * [x] Azure Drake
+* [x] Bloodsail Raider
 * [x] Captain's Parrot
 * [x] Deathlord
 * [x] Demolisher
@@ -79,7 +80,6 @@
 * [x] Wild Pyromancer
 * [ ] Auchenai Soulpriest
 * [ ] Baron Rivendare
-* [ ] Bloodsail Raider
 * [ ] Crazed Alchemist
 * [ ] Dread Corsair
 * [ ] Dread Infernal
