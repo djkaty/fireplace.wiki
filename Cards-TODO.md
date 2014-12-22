@@ -61,6 +61,7 @@
 * [x] Flesheating Ghoul
 * [x] Frostwolf Warlord
 * [x] Gadgetzan Auctioneer
+* [x] Gruul
 * [x] Gurubashi Berserker
 * [x] Knife Juggler
 * [x] Lightwarden
@@ -88,7 +89,6 @@
 * [ ] Faerie Dragon
 * [ ] Feugen
 * [ ] Gelbin Mekkatorque (and friends)
-* [ ] Gruul
 * [ ] Kirin Tor Mage
 * [ ] Loatheb
 * [ ] Mad Bomber
