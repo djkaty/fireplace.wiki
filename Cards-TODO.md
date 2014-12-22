@@ -115,7 +115,7 @@
 
 
 ##### Weapons
-* [ ] Truesilver Champion
+* [x] Truesilver Champion
 * [ ] Gorehowl
 * [ ] Gladiator's Longbow
 
