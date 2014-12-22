@@ -1,6 +1,3 @@
-# Fireplace
-### Hearthstone Simulator
-
 #### TODO
 * [x] Events (Knife Juggler, Berserkers, Raise Dead, etc)
 * [ ] Tests for Auctioneer spell ordering
