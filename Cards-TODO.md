@@ -56,6 +56,7 @@
 * [x] Captain's Parrot
 * [x] Deathlord
 * [x] Demolisher
+* [x] Dread Infernal
 * [x] Edwin VanCleef
 * [x] Flametongue Totem
 * [x] Flesheating Ghoul
@@ -84,7 +85,6 @@
 * [ ] Baron Rivendare
 * [ ] Crazed Alchemist
 * [ ] Dread Corsair
-* [ ] Dread Infernal
 * [ ] Ethereal Arcanist
 * [ ] Faerie Dragon
 * [ ] Feugen
