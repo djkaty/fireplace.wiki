@@ -77,6 +77,7 @@
 * [x] Unbound Elemental
 * [x] Undertaker
 * [x] Violet Teacher
+* [x] Void Terror
 * [x] Wild Pyromancer
 * [ ] Auchenai Soulpriest
 * [ ] Baron Rivendare
@@ -108,7 +109,6 @@
 * [ ] Summoning Portal
 * [ ] Tinkmaster Overspark
 * [ ] Venture Co. Mercenary
-* [ ] Void Terror
 * [ ] Warsong Commander
 * [ ] Water Elemental
 * [ ] Ysera (and dream cards)
