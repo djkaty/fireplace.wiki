@@ -54,6 +54,7 @@
 * [x] Azure Drake
 * [x] Bloodsail Raider
 * [x] Captain's Parrot
+* [x] Crazed Alchemist
 * [x] Deathlord
 * [x] Demolisher
 * [x] Dread Infernal
@@ -83,7 +84,6 @@
 * [x] Wild Pyromancer
 * [ ] Auchenai Soulpriest
 * [ ] Baron Rivendare
-* [ ] Crazed Alchemist
 * [ ] Dread Corsair
 * [ ] Ethereal Arcanist
 * [ ] Faerie Dragon
