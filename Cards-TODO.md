@@ -8,7 +8,7 @@
 ##### Warlock
 * [x] Power Overwhelming
 * [x] Sense Demons
-* [ ] Corruption
+* [x] Corruption
 
 ##### Mage
 * [ ] Polymorph
