@@ -42,9 +42,9 @@
 
 ##### Priest
 * [x] Mass Dispel
+* [x] Shadow Madness
 * [ ] Inner Fire
 * [ ] Divine Spirit
-* [ ] Shadow Madness
 * [ ] Shadowform
 
 #### Minions
