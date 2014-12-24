@@ -8,7 +8,8 @@
 * [x] Combo
 * [x] Max attacks per turn
  * [x] Windfury
-* [ ] Transcendance, Chromatic, Taunt
+* [ ] Transcendance, Taunt
+* [x] Chromatic
 * [x] Frozen
 * [x] Can't Attack
 * [x] Silence
