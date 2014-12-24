@@ -1,3 +1,7 @@
+# Fireplace
+Fireplace is a simulator for [Hearthstone](http://playhearthstone.com). Fireplace can create Game objects and keep track of their state and offers an API to play cards, interact with the board and game state, etc.
+Fireplace uses the [game files](https://github.com/jleclanche/hearthstone-data) as a basis for most cards and also offers an API to manually define cards and override values defined in the game files. For more information about card definitions, see the [wiki page](https://github.com/jleclanche/fireplace/wiki/Card-Definitions)
+
 ## Entities
 All game objects are a subclass of `Entity`. Entities track their public properties in a `tags` dictionary containing key-value pairs for `GameTag` keys and bool, int, str or Entity values. The Fireplace API lets the user get, set, and remove the more common tags through public properties on the Entity objects themselves.
 
@@ -42,3 +46,6 @@ Finally, on Minion cards, slots are used to determine the Enrage buffs. Enrage i
 #### Auras
 Auras are a special type of Enchantment which is applied to several characters at once. An Aura generally has a source, and will be removed if the source is removed or silenced. If an aura's source is a Minion and has the ADJACENT_BUFF tag, the aura will only be applied to the minions adjacent to that minion.
 For that purpose, the aura source creates an Aura virtual card in the Game entity. The Aura Card will receive events and on UPDATE will create and apply an Enchantment of itself to all entities for which it is a valid target.
+
+## Events
+Documentation on events can be found [here](https://github.com/jleclanche/fireplace/wiki/Events).
