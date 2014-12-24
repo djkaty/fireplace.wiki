@@ -1,4 +1,4 @@
-1. Fireplace has an event system which allows any Entity to bind actions to various changes in the game state.
+Fireplace has an event system which allows any Entity to bind actions to various changes in the game state.
 
 There are three tiers of event audiences:
 
