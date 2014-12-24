@@ -12,7 +12,7 @@
 
 ##### Mage
 * [ ] Polymorph
-* [ ] Arcane Missiles
+* [x] Arcane Missiles
 
 ##### Hunter
 * [x] Hunter's Mark
@@ -34,10 +34,10 @@
 * [x] Innervate
 
 ##### Paladin
+* [x] Avenging Wrath
 * [x] Humility
 * [x] Equality
 * [ ] Blessed Champion
-* [ ] Avenging Wrath
 * [ ] Blessing of Wisdom
 
 ##### Priest
@@ -67,6 +67,7 @@
 * [x] Gurubashi Berserker
 * [x] Knife Juggler
 * [x] Lightwarden
+* [x] Mad Bomber
 * [x] Mad Scientist
 * [x] Mana Addict
 * [x] Murloc Tidecaller
@@ -91,7 +92,6 @@
 * [ ] Gelbin Mekkatorque (and friends)
 * [ ] Kirin Tor Mage
 * [ ] Loatheb
-* [ ] Mad Bomber
 * [ ] Mana Wraith
 * [ ] Millhouse Manastorm
 * [ ] Molten Giant
