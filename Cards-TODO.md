@@ -77,6 +77,7 @@
 * [x] Shade of Naxxramas
 * [x] Spectral Knight
 * [x] Spellbreaker
+* [x] Starving Buzzard
 * [x] Stoneskin Gargoyle
 * [x] Sunfury Protector
 * [x] Twilight Drake
@@ -104,7 +105,6 @@
 * [ ] Sea Giant
 * [ ] Southsea Deckhand
 * [ ] Stalagg
-* [ ] Starving Buzzard
 * [ ] Sorcerer's Apprentice
 * [ ] Summoning Portal
 * [ ] Tinkmaster Overspark
