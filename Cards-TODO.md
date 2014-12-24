@@ -59,6 +59,7 @@
 * [x] Demolisher
 * [x] Dread Infernal
 * [x] Edwin VanCleef
+* [x] Faerie Dragon
 * [x] Flametongue Totem
 * [x] Flesheating Ghoul
 * [x] Frostwolf Warlord
@@ -74,6 +75,7 @@
 * [x] Questing Adventurer
 * [x] Secretkeeper
 * [x] Shade of Naxxramas
+* [x] Spectral Knight
 * [x] Spellbreaker
 * [x] Stoneskin Gargoyle
 * [x] Sunfury Protector
@@ -87,7 +89,6 @@
 * [ ] Baron Rivendare
 * [ ] Dread Corsair
 * [ ] Ethereal Arcanist
-* [ ] Faerie Dragon
 * [ ] Feugen
 * [ ] Gelbin Mekkatorque (and friends)
 * [ ] Kirin Tor Mage
@@ -105,7 +106,6 @@
 * [ ] Stalagg
 * [ ] Starving Buzzard
 * [ ] Sorcerer's Apprentice
-* [ ] Spectral Knight
 * [ ] Summoning Portal
 * [ ] Tinkmaster Overspark
 * [ ] Venture Co. Mercenary
