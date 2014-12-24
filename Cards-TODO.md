@@ -120,4 +120,4 @@
 * [ ] Gladiator's Longbow
 
 #### Other
-* [ ] Deathcharger
+* [x] Deathcharger
