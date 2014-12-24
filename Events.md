@@ -2,9 +2,9 @@ Fireplace has an event system which allows any Entity to bind actions to various
 
 There are three tiers of event audiences:
 
- #. Game
- #. Player
- #. Card
+#. Game
+#. Player
+#. Card
 
 Events broadcast to the first tier will be sent to all entities (Game, both Players and all Cards in PLAY including their own buffs, with some restrictions). Likewise, events broadcast to Player will be seen by the Player in question and all its entities (its own Cards in PLAY and their buffs). Finally, events broadcast to Card instances will only be seen by the Card and any of its own entities (Buffs, Enrage, etc).
 
