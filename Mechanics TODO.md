@@ -3,7 +3,7 @@
 * [ ] Tests for Auctioneer spell ordering
 * [ ] Ticks (Sylvanas, Ragnaros+Heal, ...)
 * [ ] Kel Thuzad / Turn graveyard
-* [ ] Dynamic values buffs
+* [x] Dynamic values buffs
 * [ ] NUM_TURNS_IN_PLAY
 * [x] Combo
 * [x] Max attacks per turn
