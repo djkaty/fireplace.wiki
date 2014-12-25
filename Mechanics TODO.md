@@ -18,9 +18,9 @@
 * [x] Poisonous
 * [x] Mind Control
 * [x] Enrage
-* [ ] Spell Power
- * [ ] GameTag.AFFECTED_BY_SPELL_POWER (Savagery)
- * [ ] GameTag.ImmuneToSpellpower
+* [x] Spell Power
+ * [ ] GameTag.AFFECTED_BY_SPELL_POWER (Savagery) (?)
+ * [x] GameTag.ImmuneToSpellpower
 * [ ] Choose One
 * [ ] Tracking (SETASIDE)
 * [ ] Morph tag
