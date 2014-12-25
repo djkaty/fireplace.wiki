@@ -23,9 +23,9 @@
 
 ##### Rogue
 * [x] Betrayal
+* [x] Conceal
 * [ ] Shadowstep
 * [ ] Preparation
-* [ ] Conceal
 * [ ] Headcrack
 
 ##### Druid
