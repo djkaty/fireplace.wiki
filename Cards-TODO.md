@@ -86,6 +86,7 @@
 * [x] Violet Teacher
 * [x] Void Terror
 * [x] Wild Pyromancer
+* [x] Ysera (and dream cards)
 * [ ] Auchenai Soulpriest
 * [ ] Baron Rivendare
 * [ ] Dread Corsair
@@ -111,7 +112,6 @@
 * [ ] Venture Co. Mercenary
 * [ ] Warsong Commander
 * [ ] Water Elemental
-* [ ] Ysera (and dream cards)
 
 
 ##### Weapons
