@@ -43,9 +43,9 @@
 ##### Priest
 * [x] Mass Dispel
 * [x] Shadow Madness
-* [ ] Inner Fire
-* [ ] Divine Spirit
-* [ ] Shadowform
+* [x] Inner Fire
+* [x] Divine Spirit
+* [x] Shadowform
 
 #### Minions
 * [x] Acolyte of Pain
@@ -59,6 +59,7 @@
 * [x] Demolisher
 * [x] Dread Infernal
 * [x] Edwin VanCleef
+* [x] Ethereal Arcanist
 * [x] Faerie Dragon
 * [x] Flametongue Totem
 * [x] Flesheating Ghoul
@@ -90,7 +91,6 @@
 * [ ] Auchenai Soulpriest
 * [ ] Baron Rivendare
 * [ ] Dread Corsair
-* [ ] Ethereal Arcanist
 * [ ] Feugen
 * [ ] Gelbin Mekkatorque (and friends)
 * [ ] Kirin Tor Mage
