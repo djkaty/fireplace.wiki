@@ -6,6 +6,8 @@ As soon as the player decides a character should hit another character, a `PROPO
 
 During the event, the proposed attackers and defender may change any number of times through various event listeners. Once the attack is ready to proceed, the PROPOSED tags are cleared, and the attacking and defending entities get `ATTACKING` and `DEFENDING` set, respectively.
 
+If an entity dies before performing its attack, `SHOULDEXITCOMBAT` will be set and it will stop performing its attack.
+
 After the attack, the attacking entity will then increase its `NUM_ATTACKS_THIS_TURN` and potentially become `EXHAUSTED`.
 
 ### Damage phase
