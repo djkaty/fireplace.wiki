@@ -52,6 +52,7 @@
 * [x] Aldor Peacekeeper
 * [x] Alarm-o-Bot
 * [x] Azure Drake
+* [x] Baron Rivendare
 * [x] Bloodsail Raider
 * [x] Captain's Parrot
 * [x] Crazed Alchemist
@@ -89,7 +90,6 @@
 * [x] Wild Pyromancer
 * [x] Ysera (and dream cards)
 * [ ] Auchenai Soulpriest
-* [ ] Baron Rivendare
 * [ ] Dread Corsair
 * [ ] Feugen
 * [ ] Gelbin Mekkatorque (and friends)
