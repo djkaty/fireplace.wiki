@@ -35,10 +35,10 @@
 
 ##### Paladin
 * [x] Avenging Wrath
+* [x] Blessing of Wisdom
 * [x] Humility
 * [x] Equality
 * [ ] Blessed Champion
-* [ ] Blessing of Wisdom
 
 ##### Priest
 * [x] Mass Dispel
