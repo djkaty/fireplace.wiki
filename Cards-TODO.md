@@ -77,6 +77,7 @@
 * [x] Mountain Giant
 * [x] Murloc Tidecaller
 * [x] Questing Adventurer
+* [x] Sea Giant
 * [x] Secretkeeper
 * [x] Shade of Naxxramas
 * [x] Spectral Knight
@@ -103,7 +104,6 @@
 * [ ] Old Murk-Eye
 * [ ] Pint-Sized Summoner
 * [ ] Prophet Velen
-* [ ] Sea Giant
 * [ ] Southsea Deckhand
 * [ ] Stalagg
 * [ ] Sorcerer's Apprentice
