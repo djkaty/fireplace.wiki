@@ -73,6 +73,8 @@
 * [x] Mad Bomber
 * [x] Mad Scientist
 * [x] Mana Addict
+* [x] Molten Giant
+* [x] Mountain Giant
 * [x] Murloc Tidecaller
 * [x] Questing Adventurer
 * [x] Secretkeeper
@@ -97,8 +99,6 @@
 * [ ] Loatheb
 * [ ] Mana Wraith
 * [ ] Millhouse Manastorm
-* [ ] Molten Giant
-* [ ] Mountain Giant
 * [ ] Nerub'ar Weblord
 * [ ] Old Murk-Eye
 * [ ] Pint-Sized Summoner
