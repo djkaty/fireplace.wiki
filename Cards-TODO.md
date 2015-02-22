@@ -3,7 +3,7 @@
 
 ##### Shaman
 * [ ] Far Sight
-* [ ] Hex
+* [x] Hex
 
 ##### Warlock
 * [x] Power Overwhelming
@@ -11,7 +11,7 @@
 * [x] Corruption
 
 ##### Mage
-* [ ] Polymorph
+* [x] Polymorph
 * [x] Arcane Missiles
 
 ##### Hunter
@@ -29,7 +29,7 @@
 * [ ] Headcrack
 
 ##### Druid
-* [ ] All Choose Ones
+* [x] All Choose Ones
 * [ ] Poison Seeds
 * [x] Innervate
 
