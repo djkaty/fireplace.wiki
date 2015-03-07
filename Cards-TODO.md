@@ -13,13 +13,13 @@
 ##### Mage
 * [x] Polymorph
 * [x] Arcane Missiles
+* [x] Water Elemental
 
 ##### Hunter
 * [x] Hunter's Mark
 * [x] Explosive Shot
 * [ ] Tracking
 * [ ] Beastial Wrath
-
 
 ##### Rogue
 * [x] Betrayal
@@ -111,7 +111,6 @@
 * [ ] Tinkmaster Overspark
 * [ ] Venture Co. Mercenary
 * [ ] Warsong Commander
-* [ ] Water Elemental
 
 
 ##### Weapons
