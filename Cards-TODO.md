@@ -13,7 +13,6 @@
 ##### Mage
 * [x] Polymorph
 * [x] Arcane Missiles
-* [x] Water Elemental
 
 ##### Hunter
 * [x] Hunter's Mark
@@ -26,7 +25,7 @@
 * [x] Conceal
 * [ ] Shadowstep
 * [ ] Preparation
-* [ ] Headcrack
+* [x] Headcrack
 
 ##### Druid
 * [x] All Choose Ones
@@ -90,6 +89,7 @@
 * [x] Undertaker
 * [x] Violet Teacher
 * [x] Void Terror
+* [x] Water Elemental
 * [x] Wild Pyromancer
 * [x] Ysera (and dream cards)
 * [ ] Auchenai Soulpriest
