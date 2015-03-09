@@ -75,6 +75,7 @@
 * [x] Molten Giant
 * [x] Mountain Giant
 * [x] Murloc Tidecaller
+* [x] Pint-Sized Summoner
 * [x] Questing Adventurer
 * [x] Sea Giant
 * [x] Secretkeeper
@@ -87,6 +88,7 @@
 * [x] Twilight Drake
 * [x] Unbound Elemental
 * [x] Undertaker
+* [x] Venture Co. Mercenary
 * [x] Violet Teacher
 * [x] Void Terror
 * [x] Water Elemental
@@ -102,14 +104,12 @@
 * [ ] Millhouse Manastorm
 * [ ] Nerub'ar Weblord
 * [ ] Old Murk-Eye
-* [ ] Pint-Sized Summoner
 * [ ] Prophet Velen
 * [ ] Southsea Deckhand
 * [ ] Stalagg
 * [ ] Sorcerer's Apprentice
 * [ ] Summoning Portal
 * [ ] Tinkmaster Overspark
-* [ ] Venture Co. Mercenary
 * [ ] Warsong Commander
 
 
