@@ -72,6 +72,7 @@
 * [x] Mad Bomber
 * [x] Mad Scientist
 * [x] Mana Addict
+* [x] Mana Wraith
 * [x] Molten Giant
 * [x] Mountain Giant
 * [x] Murloc Tidecaller
@@ -100,7 +101,6 @@
 * [ ] Gelbin Mekkatorque (and friends)
 * [ ] Kirin Tor Mage
 * [ ] Loatheb
-* [ ] Mana Wraith
 * [ ] Millhouse Manastorm
 * [ ] Nerub'ar Weblord
 * [ ] Old Murk-Eye
