@@ -1,5 +1,6 @@
 ##### Warrior
-* [ ] Commanding Shout
+* [x] Commanding Shout
+ * [ ] For fresh minions too
 
 ##### Shaman
 * [ ] Far Sight
