@@ -70,10 +70,12 @@
 * [x] Gurubashi Berserker
 * [x] Knife Juggler
 * [x] Lightwarden
+* [x] Loatheb
 * [x] Mad Bomber
 * [x] Mad Scientist
 * [x] Mana Addict
 * [x] Mana Wraith
+* [x] Millhouse Manastorm
 * [x] Molten Giant
 * [x] Mountain Giant
 * [x] Murloc Tidecaller
@@ -101,8 +103,6 @@
 * [ ] Feugen
 * [ ] Gelbin Mekkatorque (and friends)
 * [ ] Kirin Tor Mage
-* [ ] Loatheb
-* [ ] Millhouse Manastorm
 * [ ] Nerub'ar Weblord
 * [ ] Old Murk-Eye
 * [ ] Prophet Velen
