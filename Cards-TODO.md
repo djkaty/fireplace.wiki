@@ -3,7 +3,7 @@
  * [ ] For fresh minions too
 
 ##### Shaman
-* [ ] Far Sight
+* [x] Far Sight
 * [x] Hex
 
 ##### Warlock
