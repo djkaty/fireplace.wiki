@@ -38,7 +38,7 @@
 * [x] Blessing of Wisdom
 * [x] Humility
 * [x] Equality
-* [ ] Blessed Champion
+* [x] Blessed Champion
 
 ##### Priest
 * [x] Mass Dispel
@@ -58,6 +58,7 @@
 * [x] Crazed Alchemist
 * [x] Deathlord
 * [x] Demolisher
+* [x] Dread Corsair
 * [x] Dread Infernal
 * [x] Edwin VanCleef
 * [x] Ethereal Arcanist
@@ -79,11 +80,14 @@
 * [x] Molten Giant
 * [x] Mountain Giant
 * [x] Murloc Tidecaller
+* [x] Nerub'ar Weblord
+* [x] Old Murk-Eye
 * [x] Pint-Sized Summoner
 * [x] Questing Adventurer
 * [x] Sea Giant
 * [x] Secretkeeper
 * [x] Shade of Naxxramas
+* [x] Sorcerer's Apprentice
 * [x] Spectral Knight
 * [x] Spellbreaker
 * [x] Starving Buzzard
@@ -99,16 +103,12 @@
 * [x] Wild Pyromancer
 * [x] Ysera (and dream cards)
 * [ ] Auchenai Soulpriest
-* [ ] Dread Corsair
 * [ ] Feugen
 * [ ] Gelbin Mekkatorque (and friends)
 * [ ] Kirin Tor Mage
-* [ ] Nerub'ar Weblord
-* [ ] Old Murk-Eye
 * [ ] Prophet Velen
 * [ ] Southsea Deckhand
 * [ ] Stalagg
-* [ ] Sorcerer's Apprentice
 * [ ] Summoning Portal
 * [ ] Tinkmaster Overspark
 * [ ] Warsong Commander
