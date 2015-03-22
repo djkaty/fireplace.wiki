@@ -88,10 +88,12 @@
 * [x] Secretkeeper
 * [x] Shade of Naxxramas
 * [x] Sorcerer's Apprentice
+* [x] Southsea Deckhand
 * [x] Spectral Knight
 * [x] Spellbreaker
 * [x] Starving Buzzard
 * [x] Stoneskin Gargoyle
+* [x] Summoning Portal
 * [x] Sunfury Protector
 * [x] Twilight Drake
 * [x] Unbound Elemental
@@ -107,9 +109,7 @@
 * [ ] Gelbin Mekkatorque (and friends)
 * [ ] Kirin Tor Mage
 * [ ] Prophet Velen
-* [ ] Southsea Deckhand
 * [ ] Stalagg
-* [ ] Summoning Portal
 * [ ] Tinkmaster Overspark
 * [ ] Warsong Commander
 
