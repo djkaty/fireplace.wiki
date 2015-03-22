@@ -96,6 +96,7 @@
 * [x] Stoneskin Gargoyle
 * [x] Summoning Portal
 * [x] Sunfury Protector
+* [x] Tinkmaster Overspark
 * [x] Twilight Drake
 * [x] Unbound Elemental
 * [x] Undertaker
@@ -110,7 +111,6 @@
 * [ ] Kirin Tor Mage
 * [ ] Prophet Velen
 * [ ] Stalagg
-* [ ] Tinkmaster Overspark
 * [ ] Warsong Commander
 
 
