@@ -68,6 +68,7 @@
 * [x] Frostwolf Warlord
 * [x] Gadgetzan Auctioneer
 * [x] Gruul
+* [x] Gelbin Mekkatorque (and friends)
 * [x] Gurubashi Berserker
 * [x] Knife Juggler
 * [x] Lightwarden
@@ -106,7 +107,6 @@
 * [x] Ysera (and dream cards)
 * [ ] Auchenai Soulpriest
 * [ ] Feugen
-* [ ] Gelbin Mekkatorque (and friends)
 * [ ] Kirin Tor Mage
 * [ ] Prophet Velen
 * [ ] Stalagg
