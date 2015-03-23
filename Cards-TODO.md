@@ -24,7 +24,7 @@
 ##### Rogue
 * [x] Betrayal
 * [x] Conceal
-* [ ] Shadowstep
+* [x] Shadowstep
 * [ ] Preparation
 * [x] Headcrack
 
