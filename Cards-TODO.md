@@ -16,10 +16,10 @@
 * [x] Arcane Missiles
 
 ##### Hunter
-* [x] Hunter's Mark
+* [x] Bestial Wrath
 * [x] Explosive Shot
+* [x] Hunter's Mark
 * [ ] Tracking
-* [ ] Beastial Wrath
 
 ##### Rogue
 * [x] Betrayal
