@@ -1,26 +1,16 @@
 #### Neutral
 * [ ] Cogmaster
- * [ ] Virtual auras
- * [ ] Blessed Champion interation? (#7)
-* [ ] Mechwarper
- * [ ] Cost reduction
-* [ ] Ogre Brute
- * [ ] FORGETFUL
-* [ ] Tinkertown Technician
- * [ ] Optional PlayRequirements
-* [ ] Piloted Shredder
- * [ ] Find same-cost minions
-
+ * Blessed Champion / Aldor tests
 
 #### Mage
-* [ ] Snowchugger
- * [ ] Freeze on Hit
-* [ ] Goblin Blastmage
- * [ ] Optional PlayRequirements 
- * [ ] Overkill prevention
-* [ ] Unstable Portal
- * [ ] Find minions
+* [x] Snowchugger
+* [x] Goblin Blastmage
+* [x] Unstable Portal
+* [ ] Flame Leviathan
+ * TOPDECK (Show on draw?)
 * [ ] Wee Spellstopper
  * [ ] Chromatic
-* [ ] Flame Leviathan
- * [ ] TOPDECK (Show on draw?)
+
+#### Priest
+* [ ] Light of the Naaru
+ * Auchenai interaction + dead target tests
