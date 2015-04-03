@@ -21,7 +21,7 @@
 * [x] Spell Power
  * [ ] GameTag.AFFECTED_BY_SPELL_POWER (Savagery) (?)
  * [x] GameTag.ImmuneToSpellpower
-* [ ] Choose One
+* [x] Choose One
 * [ ] Tracking (SETASIDE)
 * [ ] Morph tag
 * [ ] GameTag.JUST_PLAYED
