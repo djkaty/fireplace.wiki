@@ -12,5 +12,5 @@
  * [ ] Chromatic
 
 #### Priest
-* [ ] Light of the Naaru
+* [x] Light of the Naaru
  * Auchenai interaction + dead target tests
