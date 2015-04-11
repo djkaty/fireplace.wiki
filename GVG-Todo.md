@@ -1,16 +1,9 @@
-#### Neutral
-* [ ] Cogmaster
- * Blessed Champion / Aldor tests
+* [ ] Flame Leviathan (GVG_007)
+* [ ] Fel Reaver (GVG_016)
 
-#### Mage
-* [x] Snowchugger
-* [x] Goblin Blastmage
-* [x] Unstable Portal
-* [ ] Flame Leviathan
- * TOPDECK (Show on draw?)
+#### Tests
+* [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
+* [ ] Light of the Naaru (Auchenai)
+
 * [ ] Wee Spellstopper
  * [ ] Chromatic
-
-#### Priest
-* [x] Light of the Naaru
- * Auchenai interaction + dead target tests
