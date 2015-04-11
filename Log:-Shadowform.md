@@ -36,3 +36,34 @@ D 16:44:28.3371490 GameState.DebugPrintOptions() -     target 1 entity=[name=Gno
 D 16:44:28.3479550 PowerProcessor.EndCurrentTaskList() - m_currentTaskList=145
 D 16:44:28.3508830 PowerProcessor.PrepareHistoryForCurrentTaskList() - m_currentTaskList=146
 ```
+
+Playing it again:
+
+```
+D 16:45:21.6773130 GameState.SendOption() - selectedOption=8 selectedSubOption=-1 selectedTarget=0 selectedPosition=0
+D 16:45:21.9610730 GameState.DebugPrintPowerList() - Count=18
+D 16:45:21.9613840 GameState.DebugPrintPower() - ACTION_START Entity=[name=Shadowform id=6 zone=HAND zonePos=10 cardId=EX1_625 player=1] SubType=PLAY Index=0 Target=0
+D 16:45:21.9618610 GameState.DebugPrintPower() -     TAG_CHANGE Entity=Adys tag=RESOURCES_USED value=3
+D 16:45:21.9622220 GameState.DebugPrintPower() -     TAG_CHANGE Entity=Adys tag=NUM_CARDS_PLAYED_THIS_TURN value=1
+D 16:45:21.9626090 GameState.DebugPrintPower() -     TAG_CHANGE Entity=[name=Shadowform id=6 zone=HAND zonePos=10 cardId=EX1_625 player=1] tag=ZONE value=PLAY
+D 16:45:21.9630720 GameState.DebugPrintPower() -     TAG_CHANGE Entity=[name=Shadowform id=6 zone=HAND zonePos=10 cardId=EX1_625 player=1] tag=ZONE_POSITION value=0
+D 16:45:21.9635510 GameState.DebugPrintPower() -     TAG_CHANGE Entity=[name=Shadowform id=6 zone=HAND zonePos=10 cardId=EX1_625 player=1] tag=JUST_PLAYED value=1
+D 16:45:21.9640180 GameState.DebugPrintPower() -     TAG_CHANGE Entity=Adys tag=LAST_CARD_PLAYED value=6
+D 16:45:21.9643860 GameState.DebugPrintPower() -     ACTION_START Entity=[name=Shadowform id=6 zone=HAND zonePos=10 cardId=EX1_625 player=1] SubType=POWER Index=-1 Target=0
+D 16:45:21.9648790 GameState.DebugPrintPower() -         FULL_ENTITY - Creating ID=73 CardID=EX1_625t2
+D 16:45:21.9652420 GameState.DebugPrintPower() -             tag=COST value=2
+D 16:45:21.9655590 GameState.DebugPrintPower() -             tag=ZONE value=PLAY
+D 16:45:21.9658800 GameState.DebugPrintPower() -             tag=CONTROLLER value=1
+D 16:45:21.9662060 GameState.DebugPrintPower() -             tag=ENTITY_ID value=73
+D 16:45:21.9665340 GameState.DebugPrintPower() -             tag=CARDTYPE value=HERO_POWER
+D 16:45:21.9668760 GameState.DebugPrintPower() -             tag=CREATOR value=6
+D 16:45:21.9672060 GameState.DebugPrintPower() -         TAG_CHANGE Entity=[name=Mind Spike id=72 zone=PLAY zonePos=2 cardId=EX1_625t player=1] tag=ZONE value=SETASIDE
+D 16:45:21.9676890 GameState.DebugPrintPower() -         TAG_CHANGE Entity=[name=Mind Spike id=72 zone=PLAY zonePos=2 cardId=EX1_625t player=1] tag=ZONE_POSITION value=0
+D 16:45:21.9681680 GameState.DebugPrintPower() -         TAG_CHANGE Entity=73 tag=ZONE_POSITION value=2
+D 16:45:21.9685280 GameState.DebugPrintPower() -     ACTION_END
+D 16:45:21.9688250 GameState.DebugPrintPower() -     TAG_CHANGE Entity=[name=Shadowform id=6 zone=HAND zonePos=10 cardId=EX1_625 player=1] tag=ZONE value=GRAVEYARD
+D 16:45:21.9692920 GameState.DebugPrintPower() -     TAG_CHANGE Entity=Adys tag=COMBO_ACTIVE value=1
+D 16:45:21.9696570 GameState.DebugPrintPower() -     TAG_CHANGE Entity=Adys tag=NUM_OPTIONS_PLAYED_THIS_TURN value=1
+D 16:45:21.9700400 GameState.DebugPrintPower() - ACTION_END
+D 16:45:21.9703310 GameState.DebugPrintPower() - TAG_CHANGE Entity=Adys tag=NUM_OPTIONS value=7
+```
