@@ -15,6 +15,8 @@
  * [ ] Dunemaul Shaman (GVG_066)
  * [ ] Mogor the Ogre (GVG_112)
 * [ ] Gnomish Experimenter (GVG_092)
+* [ ] Mimiron's Head (GVG_111)
+ * [ ] V-07-TR-0N (GVG_111t)
  
 #### Tests
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
