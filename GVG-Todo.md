@@ -5,6 +5,7 @@
 * [ ] Malorne (GVG_035)
 * [ ] Imp-losion (GVG_045) (Spellpower interaction)
 * [ ] Bouncing Blade (GVG_050)
+* [ ] Ogre Warmaul (GVG_054)
  
 #### Tests
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
