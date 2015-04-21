@@ -4,6 +4,7 @@
 * [ ] Recycle (GVG_031)
 * [ ] Malorne (GVG_035)
 * [ ] Imp-losion (GVG_045) (Spellpower interaction)
+* [ ] Bouncing Blade (GVG_050)
  
 #### Tests
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
