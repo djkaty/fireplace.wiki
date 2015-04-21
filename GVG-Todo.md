@@ -6,6 +6,8 @@
 * [ ] Imp-losion (GVG_045) (Spellpower interaction)
 * [ ] Bouncing Blade (GVG_050)
 * [ ] Ogre Warmaul (GVG_054)
+ * [ ] Ogre Brute (GVG_065)
+ * [ ] Dunemaul Shaman (GVG_066)
 * [ ] Iron Juggernaut / Burrowing Mine (GVG_056)
  
 #### Tests
