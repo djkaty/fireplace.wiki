@@ -1,10 +1,12 @@
 * [ ] Flame Leviathan (GVG_007)
 * [ ] Fel Reaver (GVG_016)
 * [ ] Feign Death (GVG_026)
-
+* [ ] Recycle (GVG_031)
+* [ ] Malorne (GVG_035)
+* [ ] Imp-losion (GVG_045) (Spellpower interaction)
+ 
 #### Tests
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
 * [ ] Light of the Naaru (Auchenai)
-
+* [ ] Grove Tender (Mana refills, max mana, ...)
 * [ ] Wee Spellstopper
- * [ ] Chromatic
