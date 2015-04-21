@@ -9,6 +9,8 @@
  * [ ] Ogre Brute (GVG_065)
  * [ ] Dunemaul Shaman (GVG_066)
 * [ ] Iron Juggernaut / Burrowing Mine (GVG_056)
+* [ ] Siege Engine (GVG_086)
+* [ ] Steamwheedle Sniper (GVG_087)
  
 #### Tests
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
