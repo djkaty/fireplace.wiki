@@ -6,6 +6,7 @@
 * [ ] Imp-losion (GVG_045) (Spellpower interaction)
 * [ ] Bouncing Blade (GVG_050)
 * [ ] Ogre Warmaul (GVG_054)
+* [ ] Iron Juggernaut / Burrowing Mine (GVG_056)
  
 #### Tests
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
