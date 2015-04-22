@@ -14,7 +14,6 @@
 * [ ] Faceless Manipulator (EX1_564)
 * [ ] Cenarius (EX1_573)
 * [ ] Ancient Mage (EX1_584) - Check generation on buff?
-* [ ] Auchenai Soulpriest (EX1_591)
 * [ ] Kirin Tor Mage (EX1_612)
 
 
