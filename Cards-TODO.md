@@ -4,7 +4,6 @@
 * [ ] Tracking
 * [ ] Gladiator's Longbow
 * [ ] Warsong Commander
-* [ ] Preparation (EX1_145)
 * [ ] Nourish (EX1_164)
 * [ ] Keeper of the Grove (EX1_166)
 * [ ] Prophet Velen (EX1_350)
