@@ -4,15 +4,12 @@
 * [ ] Tracking
 * [ ] Gladiator's Longbow
 * [ ] Warsong Commander
-* [ ] Nourish (EX1_164)
-* [ ] Keeper of the Grove (EX1_166)
 * [ ] Prophet Velen (EX1_350)
 * [ ] Gorehowl (EX1_411)
 * [ ] Nozdormu (EX1_560)
 * [ ] Alexstrasza (EX1_561)
 * [ ] Onyxia (EX1_562)
 * [ ] Faceless Manipulator (EX1_564)
-* [ ] Cenarius (EX1_573)
 * [ ] Ancient Mage (EX1_584) - Check generation on buff?
 * [ ] Kirin Tor Mage (EX1_612)
 
