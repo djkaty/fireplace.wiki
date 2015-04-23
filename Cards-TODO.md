@@ -11,7 +11,6 @@
 * [ ] Onyxia (EX1_562)
 * [ ] Faceless Manipulator (EX1_564)
 * [ ] Ancient Mage (EX1_584) - Check generation on buff?
-* [ ] Kirin Tor Mage (EX1_612)
 
 
 ##### Secrets
