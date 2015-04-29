@@ -16,7 +16,7 @@ In addition to the base selector, there are some special selectors to make it ea
 
 ## Events
 
-## Card API
+## Card Script API
 
 ### Card.action
 ### Card.apply
