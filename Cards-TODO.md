@@ -19,6 +19,7 @@
 * [ ] Redemption (EX1_136)
 * [ ] Counterspell (EX1_287)
 * [ ] Mirror Entity (EX1_294)
+ * Copy Mechanic (copy incl tags eg  Mirror Entity Blademaster -> 4/3)
 * [ ] Ice Block (EX1_295)
 * [ ] Repentance (EX1_379)
 * [ ] Misdirection (EX1_533)
