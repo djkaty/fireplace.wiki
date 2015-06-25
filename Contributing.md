@@ -9,7 +9,7 @@ Please adhere to the coding style throughout the project.
 Also see: [How to name things in programming](http://www.slideshare.net/pirhilton/how-to-name-things-the-hardest-problem-in-programming)
 
 
-### Commits
+### Commits and Pull Requests
 
 Keep the commit log as healthy as the code. It is one of the first places new contributors will look at the project.
 
@@ -17,3 +17,11 @@ Keep the commit log as healthy as the code. It is one of the first places new co
 1. Every commit should pass all tests on its own.
 1. Follow [these conventions](http://chris.beams.io/posts/git-commit/) when writing the commit message
 
+When filing a Pull Request, make sure it is rebased on top of most recent master. If you need to modify it or amend it in some way, you should always appropriately [fixup](https://help.github.com/articles/about-git-rebase/) the issues in git and force-push your changes to your fork.
+
+Also see: [Github Help: Using Pull Requests](https://help.github.com/articles/using-pull-requests/)
+
+
+### Need help?
+
+You can always ask for help in our IRC channel, `#Hearthsim` on [Freenode](https://freenode.net/).
