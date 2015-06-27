@@ -31,7 +31,6 @@
 
 ##### Naxxramas set
 * [ ] Echoing Ooze (FP1_003)
-* [ ] Kel'Thuzad (FP1_013)
 * [ ] Stalagg (FP1_014) + Feugen (FP1_015)
 * [ ] Poison Seeds (FP1_019)
 
