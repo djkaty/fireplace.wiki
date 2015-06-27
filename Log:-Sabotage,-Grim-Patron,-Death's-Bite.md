@@ -1,6 +1,6 @@
 Using Sabotage on a Death's Bite and Grim Patron, regardless of order of play, works like this: The minion is targeted and set 'pending destroy', then the weapon is instantly destroyed and triggered, then the Spell Text Phase is over.
 
-https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=0m00s
+https://www.youtube.com/watch?v=eoEEeCYg0j4&t=0m00s
 
 
 ```
