@@ -1,6 +1,6 @@
 Acolyte of Pain, Acolyte of Pain, Death's Bite is played (see side-bar for proof of order), then Blade Flurry is cast. Both the Blade Flurry AoE and Death's Bite Deathrattle hit the Acolytes of Pain, thus each one draws two cards.
 
-https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=0m34s
+https://www.youtube.com/watch?v=eoEEeCYg0j4&t=0m34s
 
 ```
 D 11:25:28.2634321 GameState.DebugPrintPower() - ACTION_START Entity=[name=Blade Flurry id=104 zone=HAND zonePos=7 cardId=CS2_233 player=1] SubType=PLAY Index=0 Target=0
