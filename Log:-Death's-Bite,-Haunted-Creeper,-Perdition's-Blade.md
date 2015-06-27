@@ -1,6 +1,6 @@
 Death's Bite, Haunted Creeper, Perdition's Blade. Again, the instant weapon destruction occurs in the same Phase the new weapon is equipped, so the Haunted Creeper is hit to -1 Health by the Death's Bite Deathrattle before death processing gets to run.
 
-https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=2m25s
+https://www.youtube.com/watch?v=eoEEeCYg0j4&t=2m25s
 
 ```
 D 12:19:31.4329307 GameState.DebugPrintPower() - ACTION_START Entity=[name=Perdition's Blade id=39 zone=HAND zonePos=1 cardId=EX1_133 player=2] SubType=PLAY Index=0 Target=[name=Haunted Creeper id=15 zone=PLAY zonePos=1 cardId=FP1_002 player=1]
