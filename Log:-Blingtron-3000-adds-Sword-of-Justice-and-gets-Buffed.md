@@ -1,6 +1,6 @@
 If you play Blingtron 3000 and it gives you a Sword of Justice, Blingtron 3000 gets the Sword of Justice buff.
 
-https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=2m51s
+https://www.youtube.com/watch?v=jw1TYQmmPEQ&t=0m07s
 
 ```
 D 12:27:40.6249109 GameState.DebugPrintPower() - ACTION_START Entity=[name=Blingtron 3000 id=81 zone=HAND zonePos=9 cardId=GVG_119 player=1] SubType=PLAY Index=0 Target=0
