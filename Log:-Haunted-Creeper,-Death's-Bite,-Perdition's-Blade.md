@@ -1,6 +1,6 @@
 Haunted Creeper, Death's Bite, Perdition's Blade. The order of events is exactly the same: The Haunted Creeper gets the damage from both the Perdition's Blade and Death's Bite before finally death processing runs.
 
-https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=3m07s
+https://www.youtube.com/watch?v=eoEEeCYg0j4&t=2m44s
 
 ```
 D 12:38:36.6884356 GameState.DebugPrintPower() - ACTION_START Entity=[name=Perdition's Blade id=60 zone=HAND zonePos=2 cardId=EX1_133 player=2] SubType=PLAY Index=0 Target=[name=Haunted Creeper id=22 zone=PLAY zonePos=1 cardId=FP1_002 player=1]
