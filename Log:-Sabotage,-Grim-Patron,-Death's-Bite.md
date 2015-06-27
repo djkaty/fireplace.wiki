@@ -1,3 +1,8 @@
+Using Sabotage on a Death's Bite and Grim Patron, regardless of order of play, works like this: The minion is targeted and set 'pending destroy', then the weapon is instantly destroyed and triggered, then the Spell Text Phase is over.
+
+https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=0m00s
+
+
 ```
 D 20:52:07.0158503 GameState.DebugPrintPower() - ACTION_START Entity=[name=Sabotage id=25 zone=HAND zonePos=2 cardId=GVG_047 player=1] SubType=PLAY Index=0 Target=0
 D 20:52:07.0178504 GameState.DebugPrintPower() -     TAG_CHANGE Entity=Patashu tag=RESOURCES_USED value=4
