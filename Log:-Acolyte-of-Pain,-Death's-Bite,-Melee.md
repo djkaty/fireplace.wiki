@@ -1,6 +1,6 @@
 Acolyte of Pain, Death's Bite. As with the other test, the Death's Bite reduced to 0 Durability is processed in the next Death Phase, not instantly, by which point the Acolyte of Pain is already removed from play.
 
-https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=2m06s
+https://www.youtube.com/watch?v=eoEEeCYg0j4&t=2m06s
 
 ```
 D 11:42:52.1221374 GameState.DebugPrintPower() - ACTION_START Entity=[name=Blade Flurry id=75 zone=HAND zonePos=4 cardId=CS2_233 player=2] SubType=PLAY Index=0 Target=0
