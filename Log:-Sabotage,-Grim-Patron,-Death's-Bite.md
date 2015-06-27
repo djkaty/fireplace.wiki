@@ -1,3 +1,4 @@
+```
 D 20:52:07.0158503 GameState.DebugPrintPower() - ACTION_START Entity=[name=Sabotage id=25 zone=HAND zonePos=2 cardId=GVG_047 player=1] SubType=PLAY Index=0 Target=0
 D 20:52:07.0178504 GameState.DebugPrintPower() -     TAG_CHANGE Entity=Patashu tag=RESOURCES_USED value=4
 D 20:52:07.0188505 GameState.DebugPrintPower() -     TAG_CHANGE Entity=Patashu tag=NUM_CARDS_PLAYED_THIS_TURN value=2
@@ -129,3 +130,4 @@ D 20:52:16.1363720 GameState.DebugPrintPower() - TAG_CHANGE Entity=GameEntity ta
 D 20:52:16.1363720 GameState.DebugPrintPower() - ACTION_START Entity=GameEntity SubType=TRIGGER Index=-1 Target=0
 D 20:52:16.1373721 GameState.DebugPrintPower() -     TAG_CHANGE Entity=GameEntity tag=NEXT_STEP value=FINAL_GAMEOVER
 D 20:52:16.1383721 GameState.DebugPrintPower() - ACTION_END
+```
