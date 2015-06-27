@@ -1,6 +1,6 @@
 If you play Blingtron 3000 and override your Powermace, Blingtron 3000 gets the Powermace buff from the Deathrattle.
 
-https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=2m25s
+https://www.youtube.com/watch?v=jw1TYQmmPEQ&t=0m00s
 
 ```
 D 12:25:56.4789541 GameState.DebugPrintPower() - ACTION_START Entity=[name=Blingtron 3000 id=77 zone=HAND zonePos=10 cardId=GVG_119 player=2] SubType=PLAY Index=0 Target=0
