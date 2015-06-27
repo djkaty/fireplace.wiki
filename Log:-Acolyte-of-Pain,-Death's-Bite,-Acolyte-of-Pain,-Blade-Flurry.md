@@ -1,6 +1,6 @@
 Acolyte of Pain, Death's Bite, Acolyte of Pain is played, then Blade Flurry is cast. This is just to show that the order of play doesn't matter - both Acolytes of Pain get hit twice and draw two cards regardless.
 
-https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=1m01s
+https://www.youtube.com/watch?v=eoEEeCYg0j4&t=1m01s
 
 ```
 D 11:42:52.1221374 GameState.DebugPrintPower() - ACTION_START Entity=[name=Blade Flurry id=75 zone=HAND zonePos=4 cardId=CS2_233 player=2] SubType=PLAY Index=0 Target=0
