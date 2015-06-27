@@ -1,6 +1,6 @@
 Death's Bite, Acolyte of Pain. Hitting the Death's Bite on it's last durability into the Acolyte of Pain only causes one card to be drawn, because weapon destruction by durability loss is handled in the next Death Phase, not instantly, by which point the Acolyte of Pain is removed from play already.
 
-https://www.youtube.com/watch?v=DLJ6G7fsq-I&t=1m38s
+https://www.youtube.com/watch?v=eoEEeCYg0j4&t=1m38s
 
 ```
 D 11:56:58.4155426 GameState.DebugPrintPower() - ACTION_START Entity=[name=Garrosh Hellscream id=36 zone=PLAY zonePos=0 cardId=HERO_01 player=2] SubType=ATTACK Index=-1 Target=[name=Acolyte of Pain id=20 zone=PLAY zonePos=1 cardId=EX1_007 player=1]
