@@ -2,6 +2,7 @@ It looks like unfreezing happens during MAIN_CLEANUP and Frozen Champion re-free
 
 ===
 
+`
 D 20:52:33.7200088 GameState.DebugPrintPower() - TAG_CHANGE Entity=GameEntity tag=STEP value=MAIN_END
 D 20:52:33.7210089 GameState.DebugPrintPower() - ACTION_START Entity=culinko SubType=TRIGGER Index=-1 Target=0
 D 20:52:33.7220089 GameState.DebugPrintPower() -     TAG_CHANGE Entity=GameEntity tag=NEXT_STEP value=MAIN_CLEANUP
@@ -68,3 +69,4 @@ D 20:52:33.7900128 GameState.DebugPrintPower() -         TAG_CHANGE Entity=Sapph
 D 20:52:33.7920129 GameState.DebugPrintPower() -     ACTION_END
 D 20:52:33.7930130 GameState.DebugPrintPower() -     TAG_CHANGE Entity=Sapphiron tag=NUM_OPTIONS_PLAYED_THIS_TURN value=1
 D 20:52:33.7940130 GameState.DebugPrintPower() - ACTION_END
+`
