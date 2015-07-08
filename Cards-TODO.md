@@ -39,7 +39,6 @@
 * [ ] Fel Reaver (GVG_016)
 * [ ] Feign Death (GVG_026)
 * [ ] Imp-losion (GVG_045) (Spellpower interaction)
-* [ ] Bouncing Blade (GVG_050)
 * [ ] Iron Juggernaut / Burrowing Mine (GVG_056)
 * [ ] Siege Engine (GVG_086)
 * [ ] Steamwheedle Sniper (GVG_087)
