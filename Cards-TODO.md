@@ -61,6 +61,5 @@
 #### Tests
 * [ ] Keeper of the Grove targeting tests
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
-* [ ] Light of the Naaru (Auchenai)
 * [ ] Grove Tender (Mana refills, max mana, ...)
 * [ ] Wee Spellstopper
