@@ -38,8 +38,6 @@
 * [ ] Flame Leviathan (GVG_007)
 * [ ] Fel Reaver (GVG_016)
 * [ ] Feign Death (GVG_026)
-* [ ] Recycle (GVG_031)
-* [ ] Malorne (GVG_035)
 * [ ] Imp-losion (GVG_045) (Spellpower interaction)
 * [ ] Bouncing Blade (GVG_050)
 * [ ] Iron Juggernaut / Burrowing Mine (GVG_056)
