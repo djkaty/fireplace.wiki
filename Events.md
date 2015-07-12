@@ -1,86 +1,34 @@
-Fireplace has an event system which allows any Entity to bind actions to various changes in the game state.
+It is possible to watch over `Action` objects. Whenever an Action is triggered, `Action.broadcast()` will run, triggering matching events in `Entity._events` for every "live" entity in the Game.
 
-There are three tiers of event audiences:
+A matching event is an Action object which has the same Action class as the triggered event, and of which the arguments encompass the queued action's arguments. For example, the event `Play(OPPONENT)` will match the action `Play(<card>)` whenever the card argument matches the `OPPONENT` selector. In other words, whenever the opponent plays a card.
 
-1. Game
-1. Player
-1. Card
+Another example: Playing a [Dread Infernal](http://hearthstone.gamepedia.com/Dread_Infernal) queues the action `Damage(ALL_CHARACTERS, 1)`. This matches [Floating Watcher]'s event `Damage(FRIENDLY_HERO)`, because the `FRIENDLY_HERO` selector will cause a Damage event on the player's Hero, which then matches the `ALL_CHARACTERS` selector.
 
-Events broadcast to the first tier will be sent to all entities (Game, both Players and all Cards in PLAY including their own buffs, with some restrictions). Likewise, events broadcast to Player will be seen by the Player in question and all its entities (its own Cards in PLAY and their buffs). Finally, events broadcast to Card instances will only be seen by the Card and any of its own entities (Buffs, Enrage, etc).
+### Event Listeners
 
-As needed, global events are re-broadcast in a more localized fashion with a prefix for Player and Card objects. For example, the `DAMAGE` event is sent to Game with the `minion` and `amount` arguments. It is re-broadcast to the `Player` that owns the minion (and then chained down to its own Cards...) as an `OWN_DAMAGE` event. Finally, the Player will re-broadcast it to the Card in question as `SELF_DAMAGE` with only the `amount` argument.
+An Event Listener can be created from an `Action` instance. There are three different methods:
 
-This design allows cards to easily bind themselves to events concerning only themselves or the player (eg. `OWN_END_TURN` rather than `END_TURN`) without having to add filtering logic in their definitions.
+ * action.`on(*actions)`
+ * action.`after(*actions)`
+ * action.`once(*actions)`
 
-Below is a list of events currently implemented.
+The `*actions` arguments are one or more action which will happen when the event listener is triggered. 
 
-#### Event list
+The `on()` event listeners are the most common. They will trigger right before the action actually resolves. `after()` event listeners will trigger after the resolution has completed. Only the `Play()` and `Summon()` action support the `after()` event listener.
 
-##### UPDATE() 
-_Audience: Game, Player, Card_
-Sent whenever an event is broadcast (excluding the `UPDATE` event). Subject to change.
+`once()` event listeners are `on()` listeners, but will only trigger once. For example, [Headcrack](http://hearthstone.gamepedia.com/Headcrack)'s combo effect is defined as `TURN_END.once(Give(CONTROLLER, "EX1_137"))`.
 
-##### TURN_BEGIN(player)
-_Audience: Game, Player, Card_
-Sent whenever a turn begins. `player` is the player whose turn begins.
+Event Listeners on cards are defined in the `events` class attribute. It is a list of all the Event Listeners on the card.
 
-###### OWN_TURN_BEGIN()
-_Audience: Player, Card_
-Sent whenever the Player's turn begins.
+### Event helpers
+Some event helpers are defined to improve readability and avoid creating unnecessary duplicate objects. The following event helpers are available in `fireplace.events`:
 
-##### TURN_END(player)
-_Audience: Game, Player, Card_
-Sent whenever a turn ends. `player` is the player whose turn begins.
-
-###### OWN_TURN_END()
-_Audience: Player, Card_
-Sent whenever the Player's turn ends.
-
-##### CARD_DRAW(player, card)
-_Audience: Game, Player, Card_
-Sent whenever a card is drawn. `player` is the player who draws the card. `card` is the card drawn.
-
-###### OWN_CARD_DRAW(card)
-_Audience: Player, Card_
-Sent whenever a card is drawn by the Player. `card` is the card drawn.
-
-##### BEFORE_ATTACK(source, target)
-_Audience: Game, Player, Card_
-Sent just before an attack is performed from `source` to `target`.
-
-##### BEFORE_OWN_ATTACK(source, target)
-_Audience: Player, Card_
-Sent just before an attack is performed from `source` to `target` by a minion owned by the Player.
-
-##### BEFORE_SELF_ATTACK(target)
-_Audience: Card_
-Sent just before an attack is performed by`source` to `target`.
-
-##### ATTACK(source, target)
-_Audience: Game, Player, Card_
-Sent when an attack is performed from `source` to `target`.
-
-##### OWN_ATTACK(source, target)
-_Audience: Player, Card_
-Sent when an attack is performed from `source` to `target` by a minion owned by the Player.
-
-##### SELF_ATTACK(target)
-_Audience: Card_
-Sent when an attack is performed by`source` to `target`.
-
-##### CARD_PLAYED
-###### OWN_CARD_PLAYED
-##### MINION_SUMMON
-###### OWN_MINION_SUMMON
-##### MINION_DESTROY
-###### OWN_MINION_DESTROY
-##### CARD_PLAYED
-###### OWN_CARD_PLAYED
-##### AFTER_CARD_PLAYED
-###### AFTER_OWN_CARD_PLAYED
-##### DAMAGE
-###### OWN_DAMAGE
-###### SELF_DAMAGE
-##### HEAL
-###### OWN_HEAL
-###### SELF_HEAL
+ * `OWN_CARD_PLAY` (`Play(CONTROLLER)`)
+ * `OWN_MINION_PLAY` (`Play(CONTROLLER, MINION)`)
+ * `OWN_SECRET_PLAY` (`Play(CONTROLLER, SECRET)`)
+ * `OWN_SPELL_PLAY` (`Play(CONTROLLER, SPELL)`)
+ * `TURN_BEGIN` (`BeginTurn()`)
+ * `OWN_TURN_BEGIN` (`BeginTurn(CONTROLLER)`)
+ * `TURN_END (`EndTurn()`)
+ * `OWN_TURN_END (`EndTurn(CONTROLLER)`)
+ * `SELF_DAMAGE` (`Damage(SELF)`)
