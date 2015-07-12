@@ -27,3 +27,5 @@ Buffs, summoned tokens and other "related" cards often have the ID of the main c
  * [Poison Cloud](http://hearthstone.gamepedia.com/Poison_Cloud_\(Normal\)) has the ID `NAX11_02`. The [Heroic version](http://hearthstone.gamepedia.com/Poison_Cloud_\(Heroic\)) has the ID `NAX11_02H`
  * [Rexxar](http://hearthstone.gamepedia.com/Rexxar) has the ID `HERO_05`. The [Alleria Windrunner skin](http://hearthstone.gamepedia.com/Alleria_Windrunner) has the ID `HERO_05a`.
  * [Elite Tauren Chieftain](http://hearthstone.gamepedia.com/Elite_Tauren_Chieftain) has the ID `PRO_001`. [I Am Murloc](http://hearthstone.gamepedia.com/I_Am_Murloc) has the ID `PRO_001a`. The summoned Murloc has the ID `PRO_001at`.
+
+The `tests/implemented.py` script will also output a list of all card names and their IDs. It's easy to find a card from there.
