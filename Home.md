@@ -1,5 +1,5 @@
 # Fireplace
-Fireplace is a simulator for [Hearthstone](http://playhearthstone.com). Fireplace can create Game objects and keep track of their state and offers an API to play cards, interact with the board and game state, etc.
+Fireplace is a simulator for [Hearthstone](http://playhearthstone.com). Fireplace can create Game objects, keep track of their state and offers an API to play cards, interact with the board and game, etc.
 Fireplace uses the [game files](https://github.com/jleclanche/hearthstone-data) as a basis for most cards and also offers an API to manually define cards and override values defined in the game files. For more information about card definitions, see the [wiki page](https://github.com/jleclanche/fireplace/wiki/Card-Definitions).
 
 ## Entities
@@ -11,7 +11,7 @@ The game is laid out in a set of Entity objects: `Game`, `Player`, and `Card` ob
 
 ### Game
 The Game object keeps track of the game's status and players. `Game.start()` will begin a game by determining the first and second Player and starting the mulligan phase.
-Once mulligan is over, the `TURN_BEGIN` event is fired and the turn takes place until `Game.endTurn()` is called, firing `TURN_END`.
+Once mulligan is over, the `TURN_BEGIN` event is fired and the turn takes place until `Game.end_turn()` is called, firing `TURN_END`.
 
 ### Player
 A Game will generally have two `Player` objects which will keep track of their `Zone`s (Deck, Hand, Play, Graveyard, ...).
