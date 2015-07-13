@@ -1,4 +1,4 @@
-*Implementation: [`fireplace/actions.py`](https://github.com/jleclanche/fireplace/blob/master/fireplace/actions.py)
+*Implementation: [`fireplace/actions.py`](https://github.com/jleclanche/fireplace/blob/master/fireplace/actions.py)*
 
 ## Game Actions
 
