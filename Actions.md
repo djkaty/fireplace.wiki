@@ -1,3 +1,5 @@
+*Implementation: [`fireplace/actions.py`](https://github.com/jleclanche/fireplace/blob/master/fireplace/actions.py)
+
 ## Game Actions
 
 These actions are used by the Game object. They can be registered on for Events, but cannot be used within cards.
