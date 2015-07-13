@@ -10,4 +10,4 @@ Hearthstone cards have four important data points:
 
 The tags dict contains most of the static data about cards such as their cost, rarity etc but also values such as Charge, Enrage etc.
 
-[Fireplace's own Card Definitions](https://github.com/jleclanche/fireplace/tree/master/fireplace/cards) are Python classes which can define powers (such as battlecries and deathrattles), event listeners (eg, OWN_MINION_SUMMON, SELF_DAMAGE, ...) and tag attributes. A lot of cards are already implemented there, use those as a reference.
+[Fireplace's own Card Definitions](https://github.com/jleclanche/fireplace/tree/master/fireplace/cards) are Python classes which can define powers (such as battlecries and deathrattles), [event listeners](https://github.com/jleclanche/fireplace/wiki/Events), etc. A lot of cards are already implemented there, use those as a reference.
