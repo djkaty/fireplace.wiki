@@ -19,7 +19,25 @@ In addition to the base selector, there are some special selectors to make it ea
 ## Card Script API
 
 ### Card.action
+
+An on-play script. This is used by spells and battlecries.
+
+### Card.activate
+
+An on-activation script. This is only relevant for Hero Powers.
+
 ### Card.apply
+
+An on-apply script, for buffs.
+
 ### Card.deathrattle
+
+A "deathrattle" script. It is only triggered if the DEATHRATTLE tag is set.
+
 ### Card.destroy
+
+An on-destroy script. It is triggered even if the DEATHRATTLE tag is not set, and cannot be removed with SILENCE. Only used in Shadow Madness.
+
 ### Card.events
+
+A list of event listeners on the card.
