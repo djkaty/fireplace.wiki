@@ -29,6 +29,6 @@ Some event helpers are defined to improve readability and avoid creating unneces
  * `OWN_SPELL_PLAY` (`Play(CONTROLLER, SPELL)`)
  * `TURN_BEGIN` (`BeginTurn()`)
  * `OWN_TURN_BEGIN` (`BeginTurn(CONTROLLER)`)
- * `TURN_END (`EndTurn()`)
- * `OWN_TURN_END (`EndTurn(CONTROLLER)`)
+ * `TURN_END` (`EndTurn()`)
+ * `OWN_TURN_END` (`EndTurn(CONTROLLER)`)
  * `SELF_DAMAGE` (`Damage(SELF)`)
