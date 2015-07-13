@@ -3,7 +3,7 @@ Fireplace is a simulator for [Hearthstone](http://playhearthstone.com). Fireplac
 Fireplace uses the [game files](https://github.com/jleclanche/hearthstone-data) as a basis for most cards and also offers an API to manually define cards and override values defined in the game files. For more information about card definitions, see the [wiki page](https://github.com/jleclanche/fireplace/wiki/Card-Definitions).
 
 ## Entities
-All game objects are a subclass of `Entity`. Entities track their public properties in a `tags` dictionary containing key-value pairs for `GameTag` keys and bool, int, str or Entity values. The Fireplace API lets the user get, set, and remove the more common tags through public properties on the Entity objects themselves.
+All game objects are a subclass of `Entity`. Entities track their public properties in a `tags` dictionary containing key-value pairs of [GameTag](https://github.com/jleclanche/fireplace/wiki/GameTags) keys and bool, int, str or Entity values. The Fireplace API lets the user get, set, and remove the more common tags through public properties on the Entity objects themselves.
 
 The game is laid out in a set of Entity objects: `Game`, `Player`, and `Card` objects. Lists of cards, such as the player's deck and hand, are kept in a `CardList` object.
 
