@@ -54,6 +54,15 @@ An evaluator has an optional "then" clause, and an optional "else" clause. To de
 Find(FRIENDLY_MINIONS + BEAST) & Hit(TARGET, 5) | Hit(TARGET, 3)
 ```
 
+#### Special action: Copy()
+
+The `Copy()` action is special. It takes a selector as argument, and returns copies of the arguments it's given.
+It can also be OR'd, in order to provide a fallback when the selector comes up empty:
+
+```python
+Summon(CONTROLLER, Copy(RANDOM_ENEMY_MINION) | "CS2_231")
+```
+
 ### Events
 
 Event listeners can be specified in `events`. The full Events reference is available [here](https://github.com/jleclanche/fireplace/wiki/Events). 
