@@ -39,6 +39,21 @@ To summon a random legendary minion that costs 5 mana, you would do:
 Summon(CONTROLLER, RandomMinion(cost=5, rarity=Rarity.LEGENDARY))
 ```
 
+### Card Evaluators
+
+When lazily evaluating a certain condition is required for a card's functionality, an Evaluator can be written. An Evaluator implements the `evaluate(source, game)` method, which returns `True` or `False`, depending on its given conditions.
+
+The following Evaluators are implemented:
+
+* `Dead(selector)`: Returns True if *every* target matching the selector is dead.
+* `Find(selector, count)`: Returns True if the selector evaluates to at least `count` entities. `count` defaults to 1.
+
+An evaluator has an optional "then" clause, and an optional "else" clause. To describe those clauses, use the `&` (binary and) and `|` (binary or) operators, respectively. For example, to implement the [Kill Command](http://hearthstone.gamepedia.com/Kill_Command) effect:
+
+```python
+Find(FRIENDLY_MINIONS + BEAST) & Hit(TARGET, 5) | Hit(TARGET, 3)
+```
+
 ### Events
 
 Event listeners can be specified in `events`. The full Events reference is available [here](https://github.com/jleclanche/fireplace/wiki/Events). 
