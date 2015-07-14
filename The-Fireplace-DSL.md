@@ -63,6 +63,16 @@ It can also be OR'd, in order to provide a fallback when the selector comes up e
 Summon(CONTROLLER, Copy(RANDOM_ENEMY_MINION) | "CS2_231")
 ```
 
+### Counters
+
+There is only one Counter currently implemented: `Count()`. It takes a `selector` argument and will evaluate to how many matches there are.
+
+For example, to draw a card for every enemy minion:
+
+```python
+Draw(CONTROLLER) * Count(ENEMY_MINIONS)
+```
+
 ### Events
 
 Event listeners can be specified in `events`. The full Events reference is available [here](https://github.com/jleclanche/fireplace/wiki/Events). 
