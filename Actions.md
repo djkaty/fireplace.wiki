@@ -102,9 +102,9 @@ Give player targets `amount` temporary mana.
 
 Mills `count` cards from the targets' decks.
 
-### Morph(targets, id)
+### Morph(targets, card)
 
-Morph minion targets into a new Minion matching `id`.
+Morph minion targets into `card`. `card` is an *Evaluated Card* (see above).
 
 ### Freeze(targets)
 
