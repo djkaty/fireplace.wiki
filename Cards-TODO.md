@@ -1,3 +1,6 @@
+##### Tutorial
+* [ ] Transcendence
+
 ##### Classic set
 * [x] Commanding Shout
  * [ ] For fresh minions too
@@ -23,9 +26,6 @@
 * [ ] Ice Block (EX1_295)
 * [ ] Repentance (EX1_379)
 * [ ] Misdirection (EX1_533)
-* [ ] Snake Trap (EX1_554)
-* [ ] Snipe (EX1_609)
-* [ ] Explosive Trap (EX1_610)
 * [ ] Duplicate (FP1_018)
 * [ ] Avenge (FP1_020)
 
@@ -39,7 +39,6 @@
 * [ ] Fel Reaver (GVG_016)
 * [ ] Feign Death (GVG_026)
 * [ ] Imp-losion (GVG_045) (Spellpower interaction)
-* [ ] Iron Juggernaut / Burrowing Mine (GVG_056)
 * [ ] Siege Engine (GVG_086)
 * [ ] Steamwheedle Sniper (GVG_087)
 * [ ] GameTag.FORGETFUL
@@ -55,7 +54,7 @@
 
 
 #### Blackrock set
-* [ ] Everything
+* [ ] Lots of things
 
 
 #### Tests
