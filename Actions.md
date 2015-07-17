@@ -134,6 +134,6 @@ Summons `card` for each target. This can be used to summon a Minion, Hero, HeroP
 
 Shuffles `card` for each target. `card` is an *Evaluated Card* (see above).
 
-### TakeControl(targets)
+### Steal(targets)
 
 Give control of the targets to  the controller of the source of the action.
