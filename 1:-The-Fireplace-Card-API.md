@@ -58,3 +58,7 @@ The following attribute scripts are supported:
  * `max_health`
 
 **Note**: When an attribute script that modifies `max_health` is set on a character, that character will immediately reset all its `DAMAGE`.
+
+----
+
+Next article: [The Fireplace DSL](https://github.com/jleclanche/fireplace/wiki/2:-The-Fireplace-DSL)
