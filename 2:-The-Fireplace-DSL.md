@@ -4,16 +4,8 @@ Hearthstone defines sequences of actions that can happen at certain times. For e
 
 Those sequences can be defined in two ways. The recommended way is using the Fireplace [DSL](https://en.wikipedia.org/wiki/Domain-specific_language). Sequences which are too complex to be implemented using the DSL can be implemented as callables, which return an iterable of actions. An **Action Sequence** refers to an argument which can be an iterable of actions, or a callable that returns an iterable of actions.
 
-
-### Actions
-
 The full Action reference is available [here](https://github.com/jleclanche/fireplace/wiki/Actions).
 
-Action sequences are supported in the following card handlers:
-
-* `action`: The main action (Battlecry or spell action). Triggers when the card is played from the hand.
-* `combo`: Same as `action`, but triggers when at least one more card was played this turn, and the `COMBO` tag is set on the card.
-* `deathrattle`: The main death action. Triggers when the card dies, if it has the `DEATHRATTLE` tag. Can be used in Enchantment cards to attach a deathrattle to a buff (Note: the `DEATHRATTLE` tag still needs to be set on the buff for it to work).
 
 ### Card Generators
 
