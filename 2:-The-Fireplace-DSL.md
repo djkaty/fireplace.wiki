@@ -64,20 +64,3 @@ For example, to draw a card for every enemy minion:
 ```python
 Draw(CONTROLLER) * Count(ENEMY_MINIONS)
 ```
-
-### Events
-
-Event listeners can be specified in `events`. The full Events reference is available [here](https://github.com/jleclanche/fireplace/wiki/Events). 
-
-### Attribute scripts
-
-Attribute scripts are callable functions that take the form `func(self, i)`. `self` is the card object, and `i` is the current value of the attribute at the level of the call. They can be used to dynamically increase/decrease certain values or set certain tags.
-
-The following attribute scripts are supported:
-
- * `atk`
- * `charge`
- * `cost`
- * `max_health`
-
-**Note**: When an attribute script that modifies `max_health` is set on a character, that character will immediately reset all its `DAMAGE`.
