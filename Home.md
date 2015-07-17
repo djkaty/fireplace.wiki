@@ -32,6 +32,6 @@ Finally, on Minion cards, slots are used to determine the Enrage buffs. Enrage i
 Auras are a special type of Enchantment which is applied to several characters at once. An Aura generally has a source, and will be removed if the source is removed or silenced. If an aura's source is a Minion and has the ADJACENT_BUFF tag, the aura will only be applied to the minions adjacent to that minion.
 For that purpose, the aura source creates an Aura virtual card in the Game entity. The Aura Card will receive events and on UPDATE will create and apply an Enchantment of itself to all entities for which it is a valid target.
 
-## Card Definitions
+----
 
-For an introduction on how cards are defined, see [Card Definitions](https://github.com/jleclanche/fireplace/wiki/Card-Definitions)
+Next article: [The Fireplace Card API](https://github.com/jleclanche/fireplace/wiki/1:-The-Fireplace-Card-API)
