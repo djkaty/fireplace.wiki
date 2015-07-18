@@ -1,4 +1,4 @@
-(From reddit)
+(From reddit, modified by Patashu)
 
 Hi again everyone!
 
@@ -18,48 +18,35 @@ Here's how to enable it:
 * Create a file called "log.config"
 * Put the following text into it:
 
-        [Zone]
-        LogLevel=1
-        FilePrinting=false
-        ConsolePrinting=true
-        ScreenPrinting=false
+```
+[Power]
+LogLevel=1
+FilePrinting=true
+ConsolePrinting=true
+ScreenPrinting=false
+```
 
 * You're DONE!
 
-Now you're all set forever. Relaunch Hearthstone if you had it open. The log file, called `output_log.txt`, containing all your data will be found in the Hearthstone installation directory:
+Now you're all set forever. Relaunch Hearthstone if you had it open. The log file, called `Power.log`, containing all your data will be found in the Hearthstone installation directory:
 
 * **Windows**:
-`C:\Program Files (x86)\Hearthstone\Hearthstone_Data\output_log.txt` (or just Program Files for 32 bit people)
-* **Mac** (I *think*): `/Applications/Hearthstone/Hearthstone.app/Contents/Data/output_log.txt`
+`C:\Program Files (x86)\Hearthstone\Logs\Power.log` (or just Program Files for 32 bit people)
+* **Mac** (I *think*): `~/Library/Logs/Unity/Player.log`
 
-When you open up that file, you'll see a bunch of information. Here's an example of the relevant lines when I played a Paladin InnKeeper:
+Power.log is the most important file for Hearthstone scientists, because it contains almost everything that occurs in a game - every tag change, every Entity being created or changing zones, every trigger and more. For example, here's Lorewalker Cho triggering:
 
-	[Zone] ZoneChangeList.ProcessChanges() - id=1 local=False [name=Garrosh Hellscream id=4 zone=PLAY zonePos=0 cardId=HERO_01 player=1] zone from  -&gt; FRIENDLY PLAY (Hero)
-	[Zone] ZoneChangeList.ProcessChanges() - id=1 local=False [name=Uther Lightbringer id=36 zone=PLAY zonePos=0 cardId=HERO_04 player=2] zone from  -&gt; OPPOSING PLAY (Hero)
-        ...
-    [Zone] ZoneChangeList.ProcessChanges() - id=7 local=False [name=The Coin id=68 zone=GRAVEYARD zonePos=0 cardId=GAME_005 player=1] zone from  -&gt; FRIENDLY GRAVEYARD
-	[Zone] ZoneChangeList.Finish() - id=2 changes=4 complete=True local=True localTrigger=[powerTask=[] entity=[name=Armorsmith id=33 zone=HAND zonePos=2 cardId=EX1_402 player=1] srcZoneTag=HAND srcPos=2 dstZoneTag=PLAY dstPos=1]
+```
+D 16:01:46.3267045 GameState.DebugPrintPower() -     ACTION_START Entity=[name=Lorewalker Cho id=38 zone=PLAY zonePos=2 cardId=EX1_100 player=2] SubType=TRIGGER Index=0 Target=0
+D 16:01:46.3282047 GameState.DebugPrintPower() -         FULL_ENTITY - Creating ID=73 CardID=
+D 16:01:46.3292048 GameState.DebugPrintPower() -             tag=ZONE value=HAND
+D 16:01:46.3297049 GameState.DebugPrintPower() -             tag=CONTROLLER value=2
+D 16:01:46.3307050 GameState.DebugPrintPower() -             tag=ENTITY_ID value=73
+D 16:01:46.3317051 GameState.DebugPrintPower() -             tag=ZONE_POSITION value=8
+D 16:01:46.3322052 GameState.DebugPrintPower() -             tag=CANT_PLAY value=0
+D 16:01:46.3332053 GameState.DebugPrintPower() -     ACTION_END
+```
 
-So you can see there that I coined out Armorsmith. This information will continue to update in that file as things are played, so you can just keep the file open and refresh it, or if you want, this can be parsed with a dead-simple program.
+This information is detailed enough to create a game replay (Hearthstone Deck Tracker does this, for example).
 
-**Now you have your entire card history stored until you exit the game.**
-
----
-For the more inclined:
-
-If you like the terminal, you can do stuff like this:
-
-	$ grep '^\[Zone.*\[name=.*zone=(PLAY|HAND).* HAND ' output_log.txt | cut -d' ' -f5- | cut -d'=' -f2- | uniq | sed -e 's/^True/ME:   /;s/^False/THEM: /;s/\[name=\(.*\) id=[0-9]*.*/\1/'
-    ME:    The Coin
-    ME:    Armorsmith
-    THEM:  Voidwalker
-
-There are also many, many more loggers, but you only *really* need Zone. If you want to track everything, including attacks, card backs, etc., you can simply copy and paste the above lines in the log.config file, replacing "ZONE" with one of these:
-
-`Asset, BattleNet, Ben, Bob, Brian, Cameron, Derek, FaceDownCard, HealthyGaming, Jay, Kyle, LoadingFile, Mike, Net, Packets, Packet, Power, Rachelle, Sound`
-
-"Kyle" shows card back information, "Bob" shows your legend rank if you have one, "Asset" shows all the loaded unity assets, etc. "Power" contains hero power, attacks, and the like.
-
----
-
-**ENJOY!** As far as I know this information does not exist anywhere else.
+Every time you re-open Hearthstone, Power.log will be erased and started from scratch, so be careful to save what you need before doing that.
