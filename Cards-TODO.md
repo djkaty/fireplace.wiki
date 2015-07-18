@@ -62,3 +62,4 @@
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
 * [ ] Grove Tender (Mana refills, max mana, ...)
 * [ ] Wee Spellstopper
+* Chromaggus + naturalize
