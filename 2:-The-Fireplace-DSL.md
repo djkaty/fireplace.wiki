@@ -55,12 +55,20 @@ It can also be OR'd, in order to provide a fallback when the selector comes up e
 Summon(CONTROLLER, Copy(RANDOM_ENEMY_MINION) | "CS2_231")
 ```
 
-### Counters
+### Lazy Numbers
 
-There is only one Counter currently implemented: `Count()`. It takes a `selector` argument and will evaluate to how many matches there are.
+The DSL supports some lazy numbers, which evaluate when the action runs. They can be used to multiply action or affect the amounts of other actions.
 
-For example, to draw a card for every enemy minion:
+There are two `LazyNum` implemented: `Count()` and `Attr()`
+
+`Count()` takes a `selector` argument and will evaluate to how many matches there are. For example, to draw a card for every enemy minion:
 
 ```python
 Draw(CONTROLLER) * Count(ENEMY_MINIONS)
+```
+
+`Attr()` takes a `selector` and a `tag` GameTag argument and will evaluate the sum of the tags matching the selector. For example, to hit a target with the total armor of your hero:
+
+```python
+Hit(TARGET, Attr(FRIENDLY_HERO, GameTag.ARMOR))
 ```
