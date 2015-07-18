@@ -64,3 +64,7 @@
 * [ ] Wee Spellstopper
 * Chromaggus + naturalize
 * Reincarnate on full board (forced deaths)
+
+
+#### Scrapboard
+* Note: [4c4406e4](https://github.com/jleclanche/fireplace/commit/4c406e403db83d1260cfb879ddbd5a51a510ffd5) switches between old-style deaths and new-style deaths ("dying" minions triggering off Death events)
