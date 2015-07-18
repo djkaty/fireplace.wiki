@@ -63,3 +63,4 @@
 * [ ] Grove Tender (Mana refills, max mana, ...)
 * [ ] Wee Spellstopper
 * Chromaggus + naturalize
+* Reincarnate on full board (forced deaths)
