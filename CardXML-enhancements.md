@@ -12,4 +12,4 @@ The tags dict contains most of the static data about cards such as their cost, r
 
 [Fireplace's own Card Definitions](https://github.com/jleclanche/fireplace/tree/master/fireplace/cards) are Python classes which can define [actions](https://github.com/jleclanche/fireplace/wiki/Actions) (such as battlecries and deathrattles), [event listeners](https://github.com/jleclanche/fireplace/wiki/Events), etc.
 
-For an introduction to the DSL used to write cards, see [The Fireplace DSL](https://github.com/jleclanche/fireplace/wiki/The-Fireplace-DSL).
+For an introduction to the DSL used to write cards, see [The Fireplace DSL](https://github.com/jleclanche/fireplace/wiki/2:-The-Fireplace-DSL).
