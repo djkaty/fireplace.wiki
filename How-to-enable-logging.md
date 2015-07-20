@@ -13,7 +13,7 @@ Here's how to enable it:
 `C:\Users\YOURUSER\AppData\Local\Blizzard\Hearthstone`
 *or just*
 `%LOCALAPPDATA%/Blizzard/Hearthstone`
-    * **Mac** (I believe): `~/Library/Application Support/Blizzard/Hearthstone`
+    * **Mac** (I believe): `~/Library/Preferences/Blizzard/Hearthstone`
 
 * Create a file called "log.config"
 * Put the following text into it:
