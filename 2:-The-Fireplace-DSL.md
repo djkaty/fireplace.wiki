@@ -75,10 +75,10 @@ Draw(CONTROLLER) * Count(ENEMY_MINIONS)
 Hit(TARGET, Attr(FRIENDLY_HERO, GameTag.ARMOR))
 ```
 
-When performing some operations on `LazyNums`, they turn into a `LazyNumEvaluator`, which lets them behave as an evaluator. For example, [Light of the Naaru](http://hearthstone.gamepedia.com/Light_of_the_Naaru) is implemented as such:
+When performing some operations on `LazyNums`, they turn into a `LazyNumEvaluator`, which lets them behave as an evaluator. For example, to draw if the friendly hero is damaged, you would do:
 
 ```python
-play = Heal(TARGET, 3), (Attr(TARGET, GameTag.DAMAGE) >= 1) & Summon(CONTROLLER, "EX1_001")
+(Attr(FRIENDLY_HERO, GameTag.DAMAGE) >= 1) & Draw(CONTROLLER)
 ```
 
 Note that the parentheses are required due to Python's [operator precedence](https://docs.python.org/3/reference/expressions.html#operator-precedence).
