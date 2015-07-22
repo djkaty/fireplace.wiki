@@ -7,7 +7,7 @@ Those sequences can be defined in two ways. The recommended way is using the Fir
 The full Action reference is available [here](https://github.com/jleclanche/fireplace/wiki/Actions).
 
 
-### Card Generators
+### Card Pickers
 
 When generating a card dynamically is needed, such as summoning a random minion of some sort, card generators can declaratively describe how the card should be picked. 
 The base generator is `fireplace.actions.RandomCardGenerator`. The following generators build on top of it:
@@ -31,6 +31,15 @@ To summon a random legendary minion that costs 5 mana, you would do:
 Summon(CONTROLLER, RandomMinion(cost=5, rarity=Rarity.LEGENDARY))
 ```
 
+#### Copy()
+
+`Copy()` is a picker that takes a selector as argument, and returns copies of the arguments it's given.
+It can also be OR'd, in order to provide a fallback when the selector comes up empty:
+
+```python
+Summon(CONTROLLER, Copy(RANDOM_ENEMY_MINION) | "CS2_231")
+```
+
 ### Card Evaluators
 
 When lazily evaluating a certain condition is required for a card's functionality, an Evaluator can be written. An Evaluator implements the `evaluate(source, game)` method, which returns `True` or `False`, depending on its given conditions.
@@ -44,15 +53,6 @@ An evaluator has an optional "then" clause, and an optional "else" clause. To de
 
 ```python
 Find(FRIENDLY_MINIONS + BEAST) & Hit(TARGET, 5) | Hit(TARGET, 3)
-```
-
-#### Special action: Copy()
-
-The `Copy()` action is special. It takes a selector as argument, and returns copies of the arguments it's given.
-It can also be OR'd, in order to provide a fallback when the selector comes up empty:
-
-```python
-Summon(CONTROLLER, Copy(RANDOM_ENEMY_MINION) | "CS2_231")
 ```
 
 ### Lazy Numbers
