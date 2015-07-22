@@ -9,8 +9,10 @@ The full Action reference is available [here](https://github.com/jleclanche/fire
 
 ### Card Pickers
 
-When generating a card dynamically is needed, such as summoning a random minion of some sort, card generators can declaratively describe how the card should be picked. 
-The base generator is `fireplace.actions.RandomCardGenerator`. The following generators build on top of it:
+When generating a card dynamically is needed, such as summoning a random minion of some sort, card pickers can declaratively describe how the card should be picked.
+
+#### Random pickers
+There is a set of RandomPickers available, all building on top of `fireplace.dsl.RandomCardPicker`:
 
  * `RandomCard()`
  * `RandomCollectible()`
@@ -19,7 +21,7 @@ The base generator is `fireplace.actions.RandomCardGenerator`. The following gen
  * `RandomWeapon()`
  * `RandomSparePart()`
 
-Each of those generators can take further filters. For example, to give the controller a random Dream Card, you would do:
+Each of those pickers, as well as the base one, can take filters. For example, to give the controller a random Dream Card, you would do:
 
 ```python
 Give(CONTROLLER, RandomCard(card_class=CardClass.DREAM))
