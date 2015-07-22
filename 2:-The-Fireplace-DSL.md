@@ -74,3 +74,7 @@ Draw(CONTROLLER) * Count(ENEMY_MINIONS)
 ```python
 Hit(TARGET, Attr(FRIENDLY_HERO, GameTag.ARMOR))
 ```
+
+When performing some operations on `LazyNums`, they turn into a `LazyNumEvaluator`, which lets them behave as an evaluator. For example, [Light of the Naaru]() is implemented as such:
+
+```
