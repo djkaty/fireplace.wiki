@@ -75,10 +75,10 @@ Draw(CONTROLLER) * Count(ENEMY_MINIONS)
 Hit(TARGET, Attr(FRIENDLY_HERO, GameTag.ARMOR))
 ```
 
-When performing some operations on `LazyNums`, they turn into a `LazyNumEvaluator`, which lets them behave as an evaluator. For example, to draw if the friendly hero is damaged, you would do:
+When performing some operations on `LazyNums`, they turn into a `LazyNumEvaluator`, which lets them behave as an evaluator. For example, to draw if the friendly hero has at least 10 armor, you would do:
 
 ```python
-(Attr(FRIENDLY_HERO, GameTag.DAMAGE) >= 1) & Draw(CONTROLLER)
+(Attr(FRIENDLY_HERO, GameTag.DAMAGE) >= 10) & Draw(CONTROLLER)
 ```
 
 Note that the parentheses are required due to Python's [operator precedence](https://docs.python.org/3/reference/expressions.html#operator-precedence).
