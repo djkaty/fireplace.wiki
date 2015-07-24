@@ -66,10 +66,6 @@ Draws *one* card for the targets from the top of their deck.
 
 Make the targets draw all cards matching the `match` selector from their deck. *Note: This will not trigger the `Draw()` event.*
 
-### ForcePlay(targets, match)
-
-Make the targets play all cards matching the `match` selector from their hand. *Note: This will not trigger the `Play()` event, nor battlecries.*
-
 ### FullHeal(targets)
 
 Helper action to call `Heal()` on the character targets, for an amount equal to their max health.
@@ -128,7 +124,7 @@ Silences minion targets.
 
 ### Summon(targets, card)
 
-Summons `card` for each target. This can be used to summon a Minion, Hero, HeroPower, or equip a Weapon. `card` is an *Evaluated Card* (see above).
+Summons `card` for each target. This can be used to summon a Minion, Hero, HeroPower, or equip a Weapon. `card` is an *Evaluated Card* (see above). Note that if `card` is a selector, the card is directly summoned from where it currently is (eg "force played").
 
 ### Shuffle(targets, card)
 
