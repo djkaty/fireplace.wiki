@@ -32,8 +32,6 @@
 
 #### GVG set
 * [ ] Flame Leviathan (GVG_007)
-* [ ] Fel Reaver (GVG_016)
-* [ ] Feign Death (GVG_026)
 * [ ] Imp-losion (GVG_045) (Spellpower interaction)
 * [ ] Siege Engine (GVG_086)
 * [ ] Steamwheedle Sniper (GVG_087)
