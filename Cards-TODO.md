@@ -18,16 +18,12 @@
 
 ##### Secrets
 * [ ] Noble Sacrifice (EX1_130)
-* [ ] Eye for an Eye (EX1_132)
 * [ ] Redemption (EX1_136)
 * [ ] Counterspell (EX1_287)
 * [ ] Mirror Entity (EX1_294)
  * Copy Mechanic (copy incl tags eg  Mirror Entity Blademaster -> 4/3)
 * [ ] Ice Block (EX1_295)
-* [ ] Repentance (EX1_379)
 * [ ] Misdirection (EX1_533)
-* [ ] Duplicate (FP1_018)
-* [ ] Avenge (FP1_020)
 
 ##### Naxxramas set
 * [ ] Echoing Ooze (FP1_003)
