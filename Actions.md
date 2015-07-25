@@ -136,4 +136,4 @@ Give control of the targets to  the controller of the source of the action.
 
 ### UnlockOverload(targets)
 
-Unlock the overload on the targets. Targets must be players.
+Unlock the overload (both locked and owed) on the targets. Targets must be players.
