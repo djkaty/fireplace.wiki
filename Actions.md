@@ -133,3 +133,7 @@ Shuffles `card` for each target. `card` is an *Evaluated Card* (see above).
 ### Steal(targets)
 
 Give control of the targets to  the controller of the source of the action.
+
+### UnlockOverload(targets)
+
+Unlock the overload on the targets. Targets must be players.
