@@ -1,5 +1,7 @@
 (From reddit, modified by Patashu)
 
+### How to enable Logging in Hearthstone
+
 Hi again everyone!
 
 Yesterday, I submitted a post about [HSBuddy](http://www.reddit.com/r/hearthstone/comments/264x3b/hsbuddy_automatically_track_your_played_cards), a tool to automatically track your played cards using TCP capture. Some were worried this violated the Blizzard TOS.
