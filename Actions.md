@@ -38,6 +38,10 @@ Buff characters with Enchantment `id`.
 
 Move a minion on the field back into the hand. *Note: Safely usable on weapons, but untested.*
 
+### Counter(targets)
+
+Counters target cards, setting `GameTag.CANT_PLAY` which prevents the on-play script from running. This is only used for [Counterspell](http://hearthstone.gamepedia.com/Counterspell). 
+
 ### Damage(targets, amount)
 
 Damage characters by `amount`. The event will not broadcast if the final amount (after armor) is 0.
