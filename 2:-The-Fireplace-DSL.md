@@ -61,7 +61,9 @@ Find(FRIENDLY_MINIONS + BEAST) & Hit(TARGET, 5) | Hit(TARGET, 3)
 
 The DSL supports some lazy numbers, which evaluate when the action runs. They can be used to multiply action or affect the amounts of other actions.
 
-There are two `LazyNum` implemented: `Count()` and `Attr()`
+There are three `LazyNum` implemented: `Count()`, `Attr()` and `RandomNumber()`.
+
+#### Count(selector)
 
 `Count()` takes a `selector` argument and will evaluate to how many matches there are. For example, to draw a card for every enemy minion:
 
@@ -69,11 +71,25 @@ There are two `LazyNum` implemented: `Count()` and `Attr()`
 Draw(CONTROLLER) * Count(ENEMY_MINIONS)
 ```
 
+#### Attr(selector, tag)
+
 `Attr()` takes a `selector` and a `tag` GameTag argument and will evaluate the sum of the tags matching the selector. For example, to hit a target with the total armor of your hero:
 
 ```python
 Hit(TARGET, Attr(FRIENDLY_HERO, GameTag.ARMOR))
 ```
+
+#### RandomNumber(num1, num2, ...)
+
+`RandomNumber()` takes two or more numbers and will randomly pick one of them at evaluation time. Note that if it is evaluated multiple times within the same action, it is not guaranteed to be the same every time.
+
+To hit enemy minions for 2-3 at random, you can do:
+
+```python
+Hit(ENEMY_MINIONS, RandomNumber(2, 3))
+```
+
+#### LazyNumEvaluator 
 
 When performing some operations on `LazyNums`, they turn into a `LazyNumEvaluator`, which lets them behave as an evaluator. For example, to draw if the friendly hero has at least 10 armor, you would do:
 
@@ -82,6 +98,8 @@ When performing some operations on `LazyNums`, they turn into a `LazyNumEvaluato
 ```
 
 Note that the parentheses are required due to Python's [operator precedence](https://docs.python.org/3/reference/expressions.html#operator-precedence).
+
+
 
 
 ### Declaratively use event arguments
