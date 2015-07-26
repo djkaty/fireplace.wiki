@@ -20,7 +20,7 @@ A player can play a card from their hand with `Player.play()`. They can directly
 The Card class encompasses all types of cards in Hearthstone and even some internal ones. A Card has a Zone which can be any of `PLAY`, `DECK`, `HAND`, `GRAVEYARD`, `REMOVEDFROMGAME`, `SETASIDE` or `SECRET`.
 When created, a Card object is immediately transformed into a `Minion`, `Spell`, `Weapon`, `Hero`, `HeroPower` or `Enchantment` instance depending on its CardType. Additionally, Spell cards with the `SECRET` tag will be transformed into a `Secret` instance.
 
-A Card has buffs and slots. A card's buffs is a CardList of Enchantment cards attached to said card, and will receive the Card's events as if they were their own. That means an Enchantment can easily attach an event listener to a card, such as Blessing of Wisdom and the SELF_ATTACK event.
+### Slots
 
 A Card's slots are additional places (such as buffs), some properties will look in order to determine the value of a GameTag. This is limited to tags that are known to have such an effect in Hearthstone for the sake of simplicity. For example, to determine a Minion's ATK (attack) value, we don't just look at its GameTag.ATK but also at all its buffs. A 3-attack minion with a -2-attack and a +5-attack buff will be a 6-attack minion.
 
