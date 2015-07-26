@@ -21,13 +21,14 @@ We will go over each one of those APIs in details below.
 
 #### Action triggers
 
-Action triggers are a sequence of actions which are triggered directly by the engine. They implement the **Battlecry**, **Combo** and **Deathrattle** keywords. The "main" action sequence of spells works the same as a Battlecry.
+Action triggers are a sequence of actions which are triggered directly by the engine. They implement the **Battlecry**, **Combo**, **Deathrattle** and **Inspire** keywords. The "main" action sequence of spells works the same as a Battlecry.
 
 They are defined as the following attributes of the card script class, respectively:
 
 * `action`: The main action trigger (Battlecry or spell action). Triggers when the card is played from the hand.
 * `combo`: Same as `action`, but triggers when at least one more card was played this turn, and the `COMBO` tag is set on the card.
 * `deathrattle`: The main death action. Triggers when the card dies, if it has the `DEATHRATTLE` tag. Can be used in Enchantment cards to attach a deathrattle to a buff (Note: the `DEATHRATTLE` tag still needs to be set on the buff for it to work).
+* `inspire`: A [new keyword in The Grand Tournament](http://hearthstone.gamepedia.com/Inspire). Will trigger after the controller's Hero Power has been used.
 
 These can be either an iterable of [Actions](https://github.com/jleclanche/fireplace/wiki/Actions), or a callable. Callable action sequences are not declarative nor introspectable and should only be used if the trigger cannot be implemented any other way.
 
