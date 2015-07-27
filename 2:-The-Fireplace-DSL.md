@@ -33,7 +33,7 @@ To summon a random legendary minion that costs 5 mana, you would do:
 Summon(CONTROLLER, RandomMinion(cost=5, rarity=Rarity.LEGENDARY))
 ```
 
-#### Copy()
+#### Copy() and ExactCopy()
 
 `Copy()` is a picker that takes a selector as argument, and returns copies of the arguments it's given.
 It can also be OR'd, in order to provide a fallback when the selector comes up empty:
@@ -41,6 +41,8 @@ It can also be OR'd, in order to provide a fallback when the selector comes up e
 ```python
 Summon(CONTROLLER, Copy(RANDOM_ENEMY_MINION) | "CS2_231")
 ```
+
+`ExactCopy()` works like `Copy()`, but will *also* copy buffs and various tags (damage, frozen, etc...).
 
 ### Card Evaluators
 
