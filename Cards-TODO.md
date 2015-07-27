@@ -7,19 +7,16 @@
 * [ ] Tracking
 * [ ] Gladiator's Longbow
 * [ ] Warsong Commander
-* [ ] Prophet Velen (EX1_350)
 * [ ] Gorehowl (EX1_411)
 * [ ] Nozdormu (EX1_560)
 * [ ] Alexstrasza (EX1_561)
 * [ ] Onyxia (EX1_562)
-* [ ] Faceless Manipulator (EX1_564)
 * [ ] Ancient Mage (EX1_584) - Check generation on buff?
 
 
 ##### Secrets
 * [ ] Noble Sacrifice (EX1_130)
 * [ ] Redemption (EX1_136)
-* [ ] Counterspell (EX1_287)
 * [ ] Mirror Entity (EX1_294)
  * Copy Mechanic (copy incl tags eg  Mirror Entity Blademaster -> 4/3)
 * [ ] Ice Block (EX1_295)
