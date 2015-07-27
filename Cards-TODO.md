@@ -24,7 +24,6 @@
 
 ##### Naxxramas set
 * [ ] Echoing Ooze (FP1_003)
-* [ ] Stalagg (FP1_014) + Feugen (FP1_015)
 * [ ] Poison Seeds (FP1_019)
 
 #### GVG set
