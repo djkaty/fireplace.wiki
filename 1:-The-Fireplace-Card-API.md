@@ -39,6 +39,10 @@ Event listeners will listen for actions triggering and immediately queue further
 
 An `EventListener` is an Action with arguments matching the desired trigger, with one or more resulting Actions attached. The objects are created by calling `on()`, `after()` or `once()` on an Action object.
 
+##### In-hand events
+
+The `in_hand` attribute works exactly like the `events` attribute, but holds Event Listeners which will trigger *while the card is in hand*. 
+
 For a full reference of Events and Event Listeners, see [Events](https://github.com/jleclanche/fireplace/wiki/Events).
 
 #### Atttribute scripts
