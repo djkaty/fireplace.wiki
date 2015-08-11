@@ -52,6 +52,7 @@ The following Evaluators are implemented:
 
 * `Dead(selector)`: Returns True if *every* target matching the selector is dead.
 * `Find(selector, count)`: Returns True if the selector evaluates to at least `count` entities. `count` defaults to 1.
+* `Joust(selector1, selector2)`: Perform a [Joust](http://hearthstone.gamepedia.com/Joust) on the total cost between `selector1` and `selector2`. Returns True if `selector1` wins it.
 
 An evaluator has an optional "then" clause, and an optional "else" clause. To describe those clauses, use the `&` (binary and) and `|` (binary or) operators, respectively. For example, to implement the [Kill Command](http://hearthstone.gamepedia.com/Kill_Command) effect:
 
