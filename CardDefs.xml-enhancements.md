@@ -1,6 +1,6 @@
 Fireplace pulls card definition data from two sources, registering and combining them together at Fireplace's initialization (first import of fireplace.cards).
 
-The `data/TextAsset` directory contains the [game files](https://github.com/HearthSim/hs-cards) which uses the CardXML format. A parser for it is available in fireplace.cards.cardxml.
+The `fireplace/cards/data/` directory contains the [game files](https://github.com/HearthSim/hs-cards) which uses the CardDefs.xml (CardXML) format. A parser for it is available in fireplace.cards.cardxml.
 
 Hearthstone cards have four important data points:
  - Their ID
