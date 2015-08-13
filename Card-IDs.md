@@ -19,7 +19,7 @@ Note that names are not necessarily unique. In fact, many Choose One druid cards
 
 ### Finding IDs
 
-If you need to figure out which ID a card is, unfortunately, neither Hearthpwn nor the Hearthstone Wiki currently display them. However, the CardXML file in `fireplace/cards/enUS.xml` does. It is human-readable, so it is easy to find cards and match them up to their ID or description.
+If you need to figure out which ID a card is, unfortunately, neither Hearthpwn nor the Hearthstone Wiki currently display them. However, the [CardDefs.xml file](https://github.com/jleclanche/fireplace/wiki/CardDefs.xml) in `fireplace/cards/data/CardDefs.xml` does. It is human-readable, so it is easy to find cards and match them up to their ID or description.
 
 Buffs, summoned tokens and other "related" cards often have the ID of the main card, with a suffix of some kind. Some examples:
 
