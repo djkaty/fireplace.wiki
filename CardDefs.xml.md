@@ -15,7 +15,7 @@ from fireplace.enums import CardType
 minions = fireplace.cards.filter(
 	collectible=True,
 	cost=3,
-	card_type=CardType.MINION
+	type=CardType.MINION
 )
 ```
 
