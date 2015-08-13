@@ -12,7 +12,11 @@ For example, to get all collectible minions that cost 3 mana:
 import fireplace.cards
 from fireplace.enums import CardType
 
-minions = fireplace.cards.filter(collectible=True, cost=3, card_type=CardType.MINION)
+minions = fireplace.cards.filter(
+	collectible=True,
+	cost=3,
+	card_type=CardType.MINION
+)
 ```
 
 Note that this will return a list of [Card IDs](https://github.com/jleclanche/fireplace/wiki/Card-IDs), not Card objects themselves.
