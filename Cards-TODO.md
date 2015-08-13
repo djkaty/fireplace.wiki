@@ -9,7 +9,7 @@
 * [ ] Warsong Commander
 * [ ] Gorehowl (EX1_411)
 * [ ] Nozdormu (EX1_560)
-* [ ] Alexstrasza (EX1_561)
+* [x] Alexstrasza (EX1_561)
 * [ ] Onyxia (EX1_562)
 * [ ] Ancient Mage (EX1_584) - Check generation on buff?
 
@@ -27,9 +27,9 @@
 * [ ] Poison Seeds (FP1_019)
 
 #### GVG set
-* [ ] Flame Leviathan (GVG_007)
+* [x] Flame Leviathan (GVG_007)
 * [ ] Imp-losion (GVG_045) (Spellpower interaction)
-* [ ] Siege Engine (GVG_086)
+* [x] Siege Engine (GVG_086)
 * [ ] Steamwheedle Sniper (GVG_087)
 * [ ] GameTag.FORGETFUL
  * [ ] Ogre Warmaul (GVG_054)
