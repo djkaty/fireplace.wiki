@@ -12,6 +12,7 @@
 - Language: Java
 - Has GUI
 - Isn't open source
+- No command line
 
 
 # [Soot](https://github.com/Mischanix/soot)
