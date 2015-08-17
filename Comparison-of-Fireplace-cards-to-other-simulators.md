@@ -9,10 +9,9 @@
 # [HearthShroud](https://github.com/thomaseding/hearthshroud)
 
 # [Metastone](http://www.demilich.net/metastone/)
-rwa > Language: Java
-> GUI: Yes
-
-Open source: No
+- Language: Java
+- Has GUI
+- Isn't open source
 
 
 # [Soot](https://github.com/Mischanix/soot)
