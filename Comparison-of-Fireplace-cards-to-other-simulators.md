@@ -5,13 +5,18 @@
 - Language: Java
 
 # [HearthBreaker ](https://github.com/danielyule/hearthbreaker)
-- Language: Java
+- Language: Python
 - Open source
 - Has GUI
 
 # [HearthSim ](https://github.com/oyachai/HearthSim/)
+- Language: Java 
+- Open source
+- Built in AI
+- Simulation mode
 
 # [HearthShroud](https://github.com/thomaseding/hearthshroud)
+- Language: Haskell
 
 # [Metastone](http://www.demilich.net/metastone/)
 - Language: Java
