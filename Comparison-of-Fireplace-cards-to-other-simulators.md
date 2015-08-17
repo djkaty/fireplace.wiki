@@ -10,8 +10,7 @@
 
 # [Metastone](http://www.demilich.net/metastone/)
 > Language: Java
-
-GUI: Yes
+> GUI: Yes
 
 Open source: No
 
