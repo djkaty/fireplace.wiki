@@ -5,6 +5,9 @@
 - Language: Java
 
 # [HearthBreaker ](https://github.com/danielyule/hearthbreaker)
+- Language: Java
+- Open source
+- Has GUI
 
 # [HearthSim ](https://github.com/oyachai/HearthSim/)
 
