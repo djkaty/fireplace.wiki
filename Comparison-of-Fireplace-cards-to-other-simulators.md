@@ -10,7 +10,10 @@
 
 # [Metastone](http://www.demilich.net/metastone/)
 Language: Java
+
 GUI: Yes
+
 Open source: No
+
 
 # [Soot](https://github.com/Mischanix/soot)
