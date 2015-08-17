@@ -13,6 +13,11 @@
 - Has GUI
 - Isn't open source
 - No command line
+- Built in AI
+- Play mode
+- Deck builder
+- Simulation mode
+- Sandbox mode
 
 
 # [Soot](https://github.com/Mischanix/soot)
