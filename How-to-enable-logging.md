@@ -1,6 +1,6 @@
 (From reddit, modified by Patashu)
 
-EDIT: As of version 3.0, there are a lot of extra lines added to the log that are just bloat. Feel free to remove all lines containing PowerProcessor and PowerTaskList to shorten it without losing any important information.
+NOTE: As of version 3.0, there are a lot of extra lines added to Power.log that are just bloat. Feel free to remove all lines containing PowerProcessor and PowerTaskList to shorten it without losing any important information.
 
 ### How to enable Logging in Hearthstone
 
