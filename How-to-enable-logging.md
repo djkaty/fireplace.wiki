@@ -18,6 +18,7 @@ Here's how to enable it:
 *or just*
 `%LOCALAPPDATA%/Blizzard/Hearthstone`
     * **Mac** (I believe): `~/Library/Preferences/Blizzard/Hearthstone`
+    * **Android**: [Instructions here](https://www.reddit.com/r/hearthstone/comments/3i2que/how_to_track_your_pack_openings_for_tomorrows_tgt/cucy4un)
 
 * Create a file called "log.config"
 * Put the following text into it:
