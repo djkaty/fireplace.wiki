@@ -4,24 +4,19 @@ NOTE: As of version 3.0, there are a lot of extra lines added to Power.log that 
 
 ### How to enable Logging in Hearthstone
 
-Hi again everyone!
+##### Windows / Wine
+Create a `log.config` file in one of the two following folders:
+* `C:\Users\YOURUSER\AppData\Local\Blizzard\Hearthstone`
+* `%LOCALAPPDATA%/Blizzard/Hearthstone`
 
-Yesterday, I submitted a post about [HSBuddy](http://www.reddit.com/r/hearthstone/comments/264x3b/hsbuddy_automatically_track_your_played_cards), a tool to automatically track your played cards using TCP capture. Some were worried this violated the Blizzard TOS.
+##### OS X
+Create a `log.config` file in the folder `~/Library/Preferences/Blizzard/Hearthstone`
 
-Well, I've *finally* found a method that uses the **little-known, but ultra-useful built-in logging of Hearthstone**.
+##### Android
+[Instructions here](https://www.reddit.com/r/hearthstone/comments/3i2que/how_to_track_your_pack_openings_for_tomorrows_tgt/cucy4un)
 
-Here's how to enable it:
-
-* Navigate to your Local Application Data directory:
-    * **Windows**: 
-`C:\Users\YOURUSER\AppData\Local\Blizzard\Hearthstone`
-*or just*
-`%LOCALAPPDATA%/Blizzard/Hearthstone`
-    * **Mac** (I believe): `~/Library/Preferences/Blizzard/Hearthstone`
-    * **Android**: [Instructions here](https://www.reddit.com/r/hearthstone/comments/3i2que/how_to_track_your_pack_openings_for_tomorrows_tgt/cucy4un)
-
-* Create a file called "log.config"
-* Put the following text into it:
+#### log.config contents
+* Put the following text in the file
 
 ```
 [Achievements]
@@ -37,9 +32,7 @@ ConsolePrinting=true
 ScreenPrinting=false
 ```
 
-* You're DONE!
-
-Now you're all set forever. Relaunch Hearthstone if you had it open. The log file, called `Power.log`, containing all your data will be found in the Hearthstone installation directory:
+You're DONE! Now you're all set forever. Relaunch Hearthstone if you had it open. The log file, called `Power.log`, containing all your data will be found in the Hearthstone installation directory:
 
 * **Windows**:
 `C:\Program Files (x86)\Hearthstone\Logs\Power.log` (or just Program Files for 32 bit people)
