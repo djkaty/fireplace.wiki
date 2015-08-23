@@ -1,4 +1,4 @@
-
+```
 9:      public static Logger Bob = new Logger("Bob");
 11:     public static Logger Mike = new Logger("Mike");
 13:     public static Logger Brian = new Logger("Brian");
@@ -45,3 +45,4 @@
 95:     public static Logger Arena = new Logger("Arena");
 97:     public static Logger EndOfGame = new Logger("EndOfGame");
 99:     public static Logger Achievements = new Logger("Achievements");
+```
