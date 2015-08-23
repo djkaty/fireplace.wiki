@@ -112,3 +112,7 @@ Action callbacks to [Events](https://github.com/jleclanche/fireplace/wiki/Events
 ```python
 Death(MINION).on(Give(CONTROLLER, Copy(Death.Args.ENTITY)))
 ```
+
+----
+
+Next article: [Card introspection](https://github.com/jleclanche/fireplace/wiki/3:-Card-introspection)
