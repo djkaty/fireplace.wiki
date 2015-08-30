@@ -31,4 +31,4 @@
 
 
 # [Soot](https://github.com/Mischanix/soot)
-- Language: Clojure/C
+- Language: C (engine), Clojure (DSL)
