@@ -1,6 +1,3 @@
-##### Tutorial
-* [ ] Transcendence
-
 ##### Classic set
 * [x] Commanding Shout
  * [ ] For fresh minions too
@@ -17,13 +14,10 @@
 ##### Secrets
 * [ ] Noble Sacrifice (EX1_130)
 * [ ] Redemption (EX1_136)
-* [ ] Mirror Entity (EX1_294)
- * Copy Mechanic (copy incl tags eg  Mirror Entity Blademaster -> 4/3)
 * [ ] Ice Block (EX1_295)
 * [ ] Misdirection (EX1_533)
 
 ##### Naxxramas set
-* [ ] Echoing Ooze (FP1_003)
 * [ ] Poison Seeds (FP1_019)
 
 #### GVG set
@@ -41,11 +35,6 @@
 * [ ] Mimiron's Head (GVG_111)
  * [ ] V-07-TR-0N (GVG_111t)
 * [ ] Foe Reaper 4000 (GVG_113)
-
-
-#### Blackrock set
-* [ ] Lots of things
-
 
 #### Tests
 * [ ] Keeper of the Grove targeting tests
