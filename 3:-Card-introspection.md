@@ -15,3 +15,7 @@ Here we take a look at the **Deathrattle** script of the Leper Gnome card (`EX1_
 >>> deathrattle._args[deathrattle.__class__.Args.AMOUNT]
 2
 ```
+
+----
+
+Next article: [Creating and playing a Game](https://github.com/jleclanche/fireplace/wiki/4:-Creating-and-playing-a-Game)
