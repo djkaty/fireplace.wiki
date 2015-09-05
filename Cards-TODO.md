@@ -1,6 +1,4 @@
 ##### Classic set
-* [x] Commanding Shout
- * [ ] For fresh minions too
 * [ ] Tracking
 * [ ] Gladiator's Longbow
 * [ ] Warsong Commander
@@ -8,7 +6,6 @@
 * [ ] Nozdormu (EX1_560)
 * [x] Alexstrasza (EX1_561)
 * [ ] Onyxia (EX1_562)
-* [ ] Ancient Mage (EX1_584) - Check generation on buff?
 
 
 ##### Secrets
@@ -41,6 +38,8 @@
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
 * [ ] Grove Tender (Mana refills, max mana, ...)
 * [ ] Wee Spellstopper
+* [ ] Commanding Shout for fresh minions, change hero
+* [ ] Ancient Mage (EX1_584) - Check generation on buff?
 * Chromaggus + naturalize
 * Reincarnate on full board (forced deaths)
 
