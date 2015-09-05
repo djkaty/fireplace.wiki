@@ -45,6 +45,16 @@ The `in_hand` attribute works exactly like the `events` attribute, but holds Eve
 
 For a full reference of Events and Event Listeners, see [Events](https://github.com/jleclanche/fireplace/wiki/Events).
 
+#### Attack target selection
+
+A card's attack targets can be determined with the `attack_targets` script. It should always be a selector. The selector will be evaluated against the Game's characters, therefore it is impossible to have non-character entities in the result. Taunts will be taken into account natively.
+
+Example:
+
+```python
+attack_targets = ENEMY_MINIONS
+```
+
 #### Atttribute scripts
 
 Attribute scripts can be used to dynamically change the value of some tags. It is used to implement effects such as the [various](http://hearthstone.gamepedia.com/Mountain_Giant) [Giants](http://hearthstone.gamepedia.com/Molten_Giant), [Southsea Deckhand](http://hearthstone.gamepedia.com/Southsea_Deckhand), [Dragon's Breath](http://hearthstone.gamepedia.com/Dragon%27s_Breath) as well as the buffs from [Equality](http://hearthstone.gamepedia.com/Equality), [Millhouse Manastorm](http://hearthstone.gamepedia.com/Millhouse_Manastorm) and many more.
