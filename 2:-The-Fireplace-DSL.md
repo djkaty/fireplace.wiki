@@ -2,7 +2,7 @@
 
 Hearthstone defines sequences of actions that can happen at certain times. For example, a Battlecry will happen when a card was played from the hand. A Deathrattle will happen when a card with the DEATHRATTLE tag dies.
 
-Those sequences can be defined in two ways. The recommended way is using the Fireplace [Domanin-Specific Language](https://en.wikipedia.org/wiki/Domain-specific_language). Sequences which are too complex to be implemented using the DSL can be implemented as callables, which return an iterable of actions. An **Action Sequence** refers to an argument which can be an iterable of actions, or a callable that returns an iterable of actions.
+Those sequences can be defined in two ways. The recommended way is using the Fireplace [Domain-Specific Language](https://en.wikipedia.org/wiki/Domain-specific_language). Sequences which are too complex to be implemented using the DSL can be implemented as callables, which return an iterable of actions. An **Action Sequence** refers to an argument which can be an iterable of actions, or a callable that returns an iterable of actions.
 
 The full Action reference is available [here](https://github.com/jleclanche/fireplace/wiki/Actions).
 
