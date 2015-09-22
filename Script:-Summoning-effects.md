@@ -1,16 +1,22 @@
 intro clip: probably hearthstone science - stolen same phase vs starving buzzard.mp4
 
-Hello everyone. When do think Knife Juggler and Starving Buzzard trigger? Do they trigger instantly when a minion is summoned, or do they trigger sometime afterwards?
+Hello everyone. Today we'll take a look at cards that trigger when minions are summoned or played. Knife Juggler. Starving Buzzard. When do they trigger? [Show gfx list of cards used in the video, like with toast's videos: Buzzard, Juggler, Undertaker]
 
-In this clip, we can see that if you play Knife Jugglers, Starving Buzzards and cast Unleash the Hounds, the Knife Jugglers trigger instantly when each Hound is summoned, then the Starving Buzzards trigger after the Spell is complete.
+[Clip]
 
-Interesting. Let's try a different setup - we'll play Dr. Boom with Knife Jugglers and Undertakers out. A similar thing happens - the Knife Jugglers trigger instantly for each Boom Bot, then the Undertakers trigger after the Battlecry is complete.
+In this clip, we can see that if you play Knife Jugglers, Starving Buzzards and cast Unleash the Hounds, the Knife Jugglers trigger instantly when each Hound is summoned, then the Starving Buzzards trigger after the Spell has completed. Interesting.
 
-And if you play Savannah Highmane on this kind of board, we will see the Starving Buzzards and Undertakers trigger together in order of play, then finally Knife Juggler triggers. Clearly Undertaker and Starving Buzzard are the same kind of trigger, and Knife Juggler is something entirely different. So, what exactly is going on here?
+[Clip]
+
+Let's try a different setup - we'll play Dr. Boom with Knife Jugglers and Undertakers out. And again - the Knife Jugglers trigger instantly for each Boom Bot, but the Undertakers only trigger after the Battlecry is complete.
+
+[Clip]
+
+And playing Savannah Highmane on this board, we see the Starving Buzzards and Undertakers trigger together in order of play, then finally Knife Juggler triggers. Clearly Undertaker and Starving Buzzard are the same kind of trigger, and Knife Juggler is something entirely different. So, what exactly is going on here?
 
 (Later, we can use Faceless Manipulator on Savannah Highmane clip, but not yet)
 
-Let's review the entire Sequence that occurs when you play a minion. Each of these Phases must be resolved before we move to the next, including the creation and resolution of Deaths after each outermost Phase. In full, the Sequence is the On Play Phase, the Battlecry Phase, the Secret Activation Phase and the After Summon Phase.
+Let's review the entire Sequence that occurs when you play a minion. Each of these Phases must be resolved before we move to the next, including the creation and resolution of Deaths after each outermost Phase. In full, the Sequence is the On Play Phase, the Battlecry Phase, the After Play Phase and the After Summon Phase.
 
 In particular, notice at the very top - 'The minion enters play and its Summon Event is created'.
 
