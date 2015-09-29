@@ -1,4 +1,13 @@
-### The basics of Hearthstone Simulation
+#### Introduction to Fireplace
+
+* [The Fireplace Card API](https://github.com/jleclanche/fireplace/wiki/1:-The-Fireplace-Card-API)
+* [The Fireplace DSL](https://github.com/jleclanche/fireplace/wiki/2:-The-Fireplace-DSL)
+* [Card introspection](https://github.com/jleclanche/fireplace/wiki/3:-Card-introspection)
+* [Creating and playing a Game](https://github.com/jleclanche/fireplace/wiki/4:-Creating-and-playing-a-Game)
+* [The CardDefs.xml file](https://github.com/jleclanche/fireplace/wiki/CardDefs.xml)
+
+
+#### Hearthstone Simulation Series
 
 * [Game State](https://github.com/jleclanche/fireplace/wiki/Hearthstone-Simulation-101:-Game-State)
 * **Game Actions**
