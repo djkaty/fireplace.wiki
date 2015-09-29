@@ -42,5 +42,6 @@ It's also worth mentioning that, when transmitting this data to the players, som
 
 Finally, when using Game Tags, it is possible (and very much recommended...) to reuse the game files for static data - this includes card names and a bunch of base values such as attack, health, taunt/divine shield/windfury-type attributes, etc. See [CardDefs.xml](https://github.com/jleclanche/fireplace/wiki/CardDefs.xml) for further information.
 
+----
 
 That's it! You're now able to describe any game state, in full. You can't do much with it yet, so in the next lesson, we'll learn about Actions and Powers.
