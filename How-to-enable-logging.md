@@ -18,7 +18,7 @@ Create a `log.config` file in the folder `~/Library/Preferences/Blizzard/Hearths
 #### log.config contents
 * Put the following text in the file
 
-```
+```ini
 [Achievements]
 LogLevel=1
 FilePrinting=true
