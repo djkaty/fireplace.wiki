@@ -1,15 +1,9 @@
-# [Brazier](https://github.com/HearthSim/Brazier)
-- Language: Java
-
-# [Focus](http://fluiddruid.net/forum/viewtopic.php?f=24&t=4808)
-- Language: Java
-
 # [HearthBreaker ](https://github.com/danielyule/hearthbreaker)
 - Language: Python
 - Open source
 - Has GUI
 
-# [HearthSim ](https://github.com/oyachai/HearthSim/)
+# [HearthSim](https://github.com/oyachai/HearthSim/)
 - Language: Java 
 - Open source
 - Built in AI
@@ -30,5 +24,15 @@
 - Sandbox mode
 
 
-# [Soot](https://github.com/Mischanix/soot)
-- Language: C (engine), Clojure (DSL)
+Other incomplete simulators:
+
+* https://github.com/TomMattinson/HearthBot
+ * Language: Java
+* [Soot](https://github.com/Mischanix/soot)
+ * Language: C (engine), Clojure (DSL)
+* [Brazier](https://github.com/HearthSim/Brazier)
+ * Language: Java
+* [Focus](http://fluiddruid.net/forum/viewtopic.php?f=24&t=4808)
+ * Language: Java
+* https://github.com/Fiskell/HearthClone
+ * Language: PHP
