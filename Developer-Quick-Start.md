@@ -1,6 +1,6 @@
 Fireplace is mainly a Python project, so setting up a development environment should be straightforward if you are familiar with normal Python tools, but there are a couple of wrinkles to be aware of.
 
-Setup instructions:
+#### Instructions
 
 1. Install Python 3.4 or above, as well as pip, and git. It's also generally useful to set up a [venv](https://docs.python.org/3/library/venv.html) at this time.
 2. Clone the repository locally, e.g. `git clone https://github.com/jleclanche/fireplace.wiki.git`
