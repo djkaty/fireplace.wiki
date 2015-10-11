@@ -11,7 +11,7 @@ Fireplace is mainly a Python project, so setting up a development environment sh
 > platform win32 -- Python 3.5.0, pytest-2.8.2, py-1.4.30, pluggy-0.3.1
 > rootdir: C:\Users\liuji\Google Drive\GitHubVisualStudio\fireplace, inifile:
 > collected 371 items
-
+>
 > test_exceptions.py ....................
 > test_hero_powers.py ......
 > test_interactions.py .
@@ -20,7 +20,7 @@ Fireplace is mainly a Python project, so setting up a development environment sh
 > ......................................................................................
 > test_mechanics.py ...........................
 > test_selector.py ..
-
+>
 > ========================= 371 passed in 18.09 seconds =========================
 
 The `python-hearthstone` dependency is unversioned, so if you run into issues, try upgrading it with `pip install --upgrade --force-reinstall -r /path/to/requirements.txt`
