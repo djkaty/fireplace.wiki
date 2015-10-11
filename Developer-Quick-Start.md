@@ -8,7 +8,8 @@ Fireplace is mainly a Python project, so setting up a development environment sh
 4. Run `boostrap.sh`, if running Bash, or `boostrap.ps1`, if under Powershell. This downloads and initializes card definitions.
 5. Check that everything works: from `test` directory, run `py.test`. A successful run looks like:
 
-```============================= test session starts =============================
+```
+============================= test session starts =============================
 platform win32 -- Python 3.5.0, pytest-2.8.2, py-1.4.30, pluggy-0.3.1
 rootdir: C:\Users\liuji\Google Drive\GitHubVisualStudio\fireplace, inifile:
 collected 371 items
