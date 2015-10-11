@@ -22,6 +22,7 @@ test_main.py ...................................................................
 test_mechanics.py ...........................
 test_selector.py ..
 
-========================= 371 passed in 18.09 seconds =========================```
+========================= 371 passed in 18.09 seconds =========================
+```
 
 The `python-hearthstone` dependency is unversioned, so if you run into issues, try upgrading it with `pip install --upgrade --force-reinstall -r /path/to/requirements.txt`
