@@ -6,6 +6,6 @@ Fireplace is mainly a Python project, so setting up a development environment sh
 2. Clone the repository locally, e.g. `git clone https://github.com/jleclanche/fireplace.wiki.git`
 3. Install requirements: `pip install -r /path/to/requirements.txt`
 4. Run `boostrap.sh`, if running Bash, or `boostrap.ps1`, if under Powershell. This downloads and initializes card definitions.
-5. Check that everything works: from the repository, run `py.test`
+5. Check that everything works: from `test` directory, run `py.test`
 
 The `python-hearthstone` dependency is unversioned, so if you run into issues, try upgrading it with `pip install --upgrade --force-reinstall -r /path/to/requirements.txt`
