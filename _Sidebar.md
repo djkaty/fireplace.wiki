@@ -6,6 +6,7 @@
 * [Creating and playing a Game](https://github.com/jleclanche/fireplace/wiki/4:-Creating-and-playing-a-Game)
 * [The CardDefs.xml file](https://github.com/jleclanche/fireplace/wiki/CardDefs.xml)
 * [How to enable logging in Hearthstone](https://github.com/jleclanche/fireplace/wiki/How-to-enable-logging)
+* [Developer Quick Start](https://github.com/jleclanche/fireplace/wiki/Developer-Quick-Start)
 
 
 #### Hearthstone Simulation Series
