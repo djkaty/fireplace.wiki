@@ -27,3 +27,10 @@ test_selector.py ..
 ```
 
 The `python-hearthstone` dependency is unversioned, so if you run into issues, try upgrading it with `pip install --upgrade --force-reinstall -r /path/to/requirements.txt`
+
+#### Installing as a Library
+
+1. `pip install -e git+https://github.com/jleclanche/fireplace.git#egg=fireplace`
+2. `pip install -r src/fireplace/requirements.txt`
+3. `src/fireplace/bootstrap.sh`
+
