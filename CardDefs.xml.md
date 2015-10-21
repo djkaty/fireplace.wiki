@@ -1,6 +1,6 @@
 Fireplace uses the [CardDefs.xml file](https://github.com/hearthsim/hs-data) to generate the static data for all the cards in Hearthstone.
 
-A parser is available [here](https://github.com/jleclanche/fireplace/blob/master/fireplace/cardxml.py).
+A Python parser is available in the [python-hearthstone repository](https://github.com/hearthsim/python-hearthstone) in [`hearthstone.cardxml`](https://github.com/HearthSim/python-hearthstone/blob/master/hearthstone/cardxml.py).
 
 ## Filtering the card data
 
