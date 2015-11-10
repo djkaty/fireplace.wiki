@@ -1,4 +1,6 @@
-Fireplace is mainly a Python project, so setting up a development environment should be straightforward if you are familiar with normal Python tools, but there are a couple of wrinkles to be aware of.
+Fireplace is mainly a Python project, so setting up a development environment should be straightforward if you are familiar with normal Python tools, but there are a couple of wrinkles to be aware of. 
+
+Alternatively, you can use a [Docker image](https://hub.docker.com/r/tobias382/fireplace/) that comes with everything pre-installed or [create your own](https://gist.github.com/elazar/909fe02686b6bbce53e7).
 
 #### Instructions
 
