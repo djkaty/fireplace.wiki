@@ -8,7 +8,7 @@ Alternatively, you can use a [Docker image](https://hub.docker.com/r/tobias382/f
 2. Clone the repository locally, e.g. `git clone https://github.com/jleclanche/fireplace.git`
 3. Install requirements: from the root of the repository `pip install -r requirements.txt`
 4. Run `bootstrap.sh`, if running Bash, or `bootstrap.ps1`, if under Powershell. This downloads and initializes card definitions.
-5. Check that everything works: from `tests` directory, run `py.test`. A successful run looks like:
+5. Check that everything works: from `tests` directory, run `py.test` (alternatively use `python -m pytest`). A successful run looks like:
 
 ```
 ============================= test session starts =============================
