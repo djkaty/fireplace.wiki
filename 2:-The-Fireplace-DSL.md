@@ -84,13 +84,15 @@ Hit(TARGET, Attr(FRIENDLY_HERO, GameTag.ARMOR))
 
 #### RandomNumber(num1, num2, ...)
 
-`RandomNumber()` takes two or more numbers and will randomly pick one of them at evaluation time. Note that if it is evaluated multiple times within the same action, it is not guaranteed to be the same every time.
+`RandomNumber()` takes two or more numbers and will randomly pick one of them at evaluation time. If it is evaluated multiple times within the same action, it is not guaranteed to be the same every time.
 
 To hit enemy minions for 2-3 at random, you can do:
 
 ```python
 Hit(ENEMY_MINIONS, RandomNumber(2, 3))
 ```
+
+Note that the parameters do *not* specifiy a range: `RandomNumber(1, 3)` will explicitely roll either 1 or 3, and never 2.
 
 #### LazyNumEvaluator 
 
