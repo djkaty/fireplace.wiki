@@ -12,6 +12,7 @@
 #### Hearthstone Simulation Series
 
 * [Game State](https://github.com/jleclanche/fireplace/wiki/Hearthstone-Simulation-101:-Game-State)
+  * [Card IDs](https://github.com/jleclanche/fireplace/wiki/Card-IDs)
   * [Understanding the Hearthstone Protocol](https://github.com/jleclanche/fireplace/wiki/Understanding-the-Hearthstone-Protocol)
 * **Game Actions**
 * **Powers and Card Actions**
