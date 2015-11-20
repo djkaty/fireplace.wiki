@@ -36,3 +36,6 @@ The `python-hearthstone` dependency is unversioned, so if you run into issues, t
 2. `pip install -r src/fireplace/requirements.txt`
 3. `src/fireplace/bootstrap.sh`
 
+#### Start contributing
+
+Great, you're now all set and ready to contribute to Fireplace. Please take a look at [CONTRIBUTING.md](https://github.com/jleclanche/fireplace/blob/master/CONTRIBUTING.md) before you start coding. If you need any help or would like to participate in the development discussions, simply join `#Hearthsim` on [Freenode](https://freenode.net/).
