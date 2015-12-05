@@ -109,10 +109,10 @@ Note that the parentheses are required due to Python's [operator precedence](htt
 
 ### Declaratively use event arguments
 
-Action callbacks to [Events](https://github.com/jleclanche/fireplace/wiki/Events) often reuse the arguments to the Event action in some way. In those cases, the `Action.Args` Enum can be used in place of what would be an entity or a number. For example, to give the controller a copy of a Minion that just died:
+Action callbacks to [Events](https://github.com/jleclanche/fireplace/wiki/Events) often reuse the arguments to the Event action in some way. In those cases, the named action parameters be used in place of what would be an entity or a number. For example, to give the controller a copy of a Minion that just died:
 
 ```python
-Death(MINION).on(Give(CONTROLLER, Copy(Death.Args.ENTITY)))
+Death(MINION).on(Give(CONTROLLER, Copy(Death.ENTITY)))
 ```
 
 ----
