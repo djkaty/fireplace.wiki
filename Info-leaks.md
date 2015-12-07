@@ -3,4 +3,5 @@
 - Choose one
 - Shuffle (Malorne, Recycle, Gang Up, Entomb)
 - Bolvar (confirm)
+- Knight of the Wild (confirm)
 - Mistcaller -> minions (confirm)
