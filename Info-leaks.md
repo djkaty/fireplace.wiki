@@ -1,0 +1,5 @@
+- TOPDECK
+- Choose one
+- Shuffle (Malorne, Recycle, Gang Up, Entomb)
+- Bolvar (confirm)
+- Mistcaller -> minions (confirm)
