@@ -1,4 +1,5 @@
 - TOPDECK
+- NUM_OPTIONS
 - Choose one
 - Shuffle (Malorne, Recycle, Gang Up, Entomb)
 - Bolvar (confirm)
