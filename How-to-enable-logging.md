@@ -36,7 +36,7 @@ You're DONE! Now you're all set forever. Relaunch Hearthstone if you had it open
 
 * **Windows**:
 `C:\Program Files (x86)\Hearthstone\Logs\Power.log` (or just Program Files for 32 bit people)
-* **Mac** (I *think*): `~/Library/Logs/Unity/Player.log`
+* **Mac**: `/Applications/Hearthstone/Logs/Power.log`
 
 Power.log is the most important file for Hearthstone scientists, because it contains almost everything that occurs in a game - every tag change, every Entity being created or changing zones, every trigger and more. For example, here's Lorewalker Cho triggering:
 
