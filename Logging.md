@@ -10,7 +10,7 @@ Where logging can be improved:
  - End of game rewards (ranked stars, daily gold, brawl packs, etc)
 
 - Arena
- - Cards (and heroes) proposed and picked
+ - Cards (and heroes) proposed
  - Number of wins and losses whenever the arena page is reached
 
 - Decks
