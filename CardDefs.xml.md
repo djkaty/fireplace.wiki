@@ -10,7 +10,7 @@ For example, to get all collectible minions that cost 3 mana:
 
 ```python
 import fireplace.cards
-from fireplace.enums import CardType
+from hearthstone.enums import CardType
 
 minions = fireplace.cards.filter(
 	collectible=True,
