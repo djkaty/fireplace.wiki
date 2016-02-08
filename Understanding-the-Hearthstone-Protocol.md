@@ -1,3 +1,5 @@
+The Hearthstone protocol is protobuf-based. For the decompiled protos, see the [hs-proto repository](https://github.com/hearthsim/hs-proto).
+
 ## Tags
 
 As we established in the [Game State article](https://github.com/jleclanche/fireplace/wiki/Hearthstone-Simulation-101:-Game-State), the Hearthstone state is a bucket of entities. It starts off completely empty, creates a Game object, Player entities, all other relevant entities and then updates those entities through various means.
