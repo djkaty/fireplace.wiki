@@ -9,7 +9,7 @@ All tag values in the protocol are integers. Boolean-like values can be 1 or 0.
 There are three "main" types of entities: Game, Player and Card. Each entity comes with an entity ID (also available in ENTITY_ID tag). Each player also comes with a PlayerID which is *not* the same as their entity ID - it is available in the PLAYER_ID tag.
 Cards contain an additional bit of data: The **[Card ID](https://github.com/jleclanche/fireplace/wiki/Card-IDs)**. They are not necessarily available immediately, in which case the Card is considered *unrevealed*. Unrevealed entities do not broadcast tag changes to players that are not allowed to see in thr entity's zone (such as the enemy's hand, or a deck).
 
-## Packets
+## Game State Packets
 
 Here is the list of state update packets:
 
@@ -62,3 +62,11 @@ This is used by the game to understand additional data about various events, mos
 * JOUST
 
 This does not affect the game state.
+
+# Other packets
+
+## Options
+
+## Choices
+
+## ?
