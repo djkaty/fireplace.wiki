@@ -69,6 +69,14 @@ This does not affect the game state.
 
 ## Options
 
+The client does not know anything about the game rules when it comes to which cards can be played and how. Instead, every input update, the server sends a list of "options" to the current player. Each option has an entity, an optional target and an optional suboption. Each suboption has an entity and an optional target.
+
+Targets and targeting requirements are done entirely serverside. The clientside card definitions XML file contains a copy of the serverside PlayRequirements for card powers, allowing it to display the correct errors when an invalid action is attempted without having to contact the server.
+
+Suboptions are **Choose One** effects, with their entities stored in SETASIDE. When the client prepares to play an option with a suboption, its suboptions are presented to the player.
+
+Playing a card is done by sending an option ID with an index (position, eg on the board), target (default 0) and suboption (default -1).
+
 ## Choices
 
-## ?
+*Not to be confused with "Choose One" (suboptions), choices are effects such as Discover and Mulligan*
