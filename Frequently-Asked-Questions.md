@@ -1,6 +1,6 @@
 ## What is this?
 
-Fireplace is a Hearthstone simulator. It allows the creation of Hearthstone games and has an API for playing cards and "cheating" the board state.
+Fireplace is a Hearthstone simulator. It allows the creation of Hearthstone games and has an API for playing cards and "cheating" the board state and simulates the resulting board state.
 
 
 ## Is it legal?
