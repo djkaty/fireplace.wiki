@@ -1,43 +1,7 @@
-##### Classic set
-* [ ] Tracking
-* [ ] Gladiator's Longbow
-* [ ] Warsong Commander
-* [ ] Gorehowl (EX1_411)
-* [ ] Nozdormu (EX1_560)
-* [x] Alexstrasza (EX1_561)
-* [ ] Onyxia (EX1_562)
-
-
-##### Secrets
-* [ ] Noble Sacrifice (EX1_130)
-* [ ] Redemption (EX1_136)
-* [ ] Ice Block (EX1_295)
-* [ ] Misdirection (EX1_533)
-
-##### Naxxramas set
-* [ ] Poison Seeds (FP1_019)
-
-#### GVG set
-* [x] Flame Leviathan (GVG_007)
-* [ ] Imp-losion (GVG_045) (Spellpower interaction)
-* [x] Siege Engine (GVG_086)
-* [ ] Steamwheedle Sniper (GVG_087)
-* [ ] GameTag.FORGETFUL
- * [ ] Ogre Warmaul (GVG_054)
- * [ ] Ogre Brute (GVG_065)
- * [ ] Dunemaul Shaman (GVG_066)
- * [ ] Ogre Ninja (GVG_088)
- * [ ] Mogor the Ogre (GVG_112)
-* [ ] Gnomish Experimenter (GVG_092)
-* [ ] Mimiron's Head (GVG_111)
- * [ ] V-07-TR-0N (GVG_111t)
-* [ ] Foe Reaper 4000 (GVG_113)
-
 #### Tests
 * [ ] Keeper of the Grove targeting tests
 * [ ] Mistress of Pain (Normal, Auchenai, buffs, betrayal)
 * [ ] Grove Tender (Mana refills, max mana, ...)
-* [ ] Wee Spellstopper
 * [ ] Commanding Shout for fresh minions, change hero
 * [ ] Ancient Mage (EX1_584) - Check generation on buff?
 * Chromaggus + naturalize
