@@ -1,1 +1,0 @@
-For now, see [http://hearthstone.gamepedia.com/User:Xinhuan/Advanced_rulebook_%28rewrite%29#Turn_sequence](http://hearthstone.gamepedia.com/User:Xinhuan/Advanced_rulebook_%28rewrite%29#Turn_sequence)
