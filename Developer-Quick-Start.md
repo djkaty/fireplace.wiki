@@ -7,8 +7,7 @@ Alternatively, you can use a [Docker image](https://hub.docker.com/r/tobias382/f
 1. Install Python 3.4 or above, as well as pip, and git. It's also generally useful to set up (and activate) a [venv](https://docs.python.org/3/library/venv.html) at this time.
 2. Clone the repository locally, e.g. `git clone https://github.com/jleclanche/fireplace.git`
 3. Install requirements: from the root of the repository `pip install -r requirements.txt`
-4. Run `bootstrap` (on Windows, requires [Powershell](https://www.microsoft.com/en-us/download/details.aspx?id=40855)). This downloads and initializes card definitions.
-5. Check that everything works: from `tests` directory, run `py.test` (alternatively use `python -m pytest`). A successful run looks like:
+4. Check that everything works: from `tests` directory, run `py.test` (alternatively use `python -m pytest`). A successful run looks like:
 
 ```
 ============================= test session starts =============================
@@ -34,7 +33,7 @@ The `python-hearthstone` dependency is unversioned, so if you run into issues, t
 
 1. `pip install -e git+https://github.com/jleclanche/fireplace.git#egg=fireplace`
 2. `pip install -r src/fireplace/requirements.txt`
-3. `src/fireplace/bootstrap.sh`
+3. `./setup.py install`
 
 #### Start contributing
 
