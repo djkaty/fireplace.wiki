@@ -60,3 +60,9 @@ Currently (June 2016), you can simply play against the current test AI by queuin
 Use the New Account tab in HearthSwitcher to create a Hearthstone account on Outland.
 
 **IMPORTANT**: Outland is intended only as an educational, bug testing and development tool. It is not for use by general Hearthstone players. Access must be approved by the server administrator, and as such you need an access key to create an account. Please contact the Outland server administrator to request an access key.
+
+## Simple AI examples
+
+Please see the file `fireplace/ai/contrib/examples.py` for examples of how to write simple rule-based AIs and to get a general feel for the fireplace API. It is recommended you create your AIs as new files in this folder.
+
+More details to follow.
