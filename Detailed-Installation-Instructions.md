@@ -45,6 +45,8 @@ We recommend using the 64-bit Python 3.5 installer which can be downloaded here:
 
 You should select `pip` and `Add Python to environment variables` in the installer and accept the default installation directory.
 
+**NOTE**: Do not choose an installation directory with spaces in the pathname. This will cause Python to fail.
+
 Once Python is installed, perform the following steps:
 
 - Click the Start Menu, right-click Computer and choose Properties
