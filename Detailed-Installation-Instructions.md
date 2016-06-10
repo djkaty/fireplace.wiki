@@ -10,12 +10,14 @@ Example: `sudo apt-get install python3`
 
 If your distro does not include Python 3.5, build it from source as follows:
 
-```wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz
+```
+wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz
 tar zxvf Python-3.5.1.tgz
 cd Python-3.5.1
 ./configure
 make
-sudo make install```
+sudo make install
+```
 
 Test your install by typing:
 
@@ -66,7 +68,11 @@ At the prompt, type:
 
 If pip does not install or upgrade correctly, use the pip bootstrapper as follows:
 
-`wget https://bootstrap.pypa.io/get-pip.py` (Windows users must download the file with a browser)
+```
+wget https://bootstrap.pypa.io/get-pip.py
+```
+(Windows users must download the file with a browser)
+
 `python get-pip.py`
 
 ### Development environment for Windows
