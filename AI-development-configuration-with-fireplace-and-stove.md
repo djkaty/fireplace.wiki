@@ -50,3 +50,13 @@ Here is what should happen:
 * You can now play against the default AI
 
 If you made it this far, congratulations! You are now ready to start AI development with fireplace!
+
+## The Outland server
+
+We operate a permanent stove server where you can play against AIs, and will eventually be able to upload your own AI scripts to simplify development if you do not want a local install of stove, as well as spectate AIs playing against each other.
+
+Currently (June 2016), you can simply play against the current test AI by queuing against the innkeeper.
+
+Use the New Account tab in HearthSwitcher to create a Hearthstone account on Outland.
+
+**IMPORTANT**: Outland is intended only as an educational, bug testing and development tool. It is not for use by general Hearthstone players. Access must be approved by the server administrator, and as such you need an access key to create an account. Please contact the Outland server administrator to request an access key.
