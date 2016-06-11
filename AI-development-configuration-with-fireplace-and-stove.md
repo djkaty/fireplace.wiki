@@ -21,6 +21,8 @@ The Kettle server and client are included in these repos and do not require a se
 
 Fireplace is written in Python and Stove is written in Go. To code AI, you should be familiar with Python.
 
+**IMPORTANT!**: Wherever you see references to the official repos in the instructions below, change those references to the forks above. You **must** be using the forks for the setup to work.
+
 Detailed Python and Fireplace installation instructions: https://github.com/djkaty/fireplace/wiki/Detailed-Installation-Instructions
 
 Detailed Go and Stove installation instructions: https://github.com/HearthSim/stove/wiki
