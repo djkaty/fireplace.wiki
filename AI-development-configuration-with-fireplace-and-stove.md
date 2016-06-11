@@ -23,6 +23,8 @@ Fireplace is written in Python and Stove is written in Go. To code AI, you shoul
 
 **IMPORTANT!**: Wherever you see references to the official repos in the instructions below, change those references to the forks above. You **must** be using the forks for the setup to work.
 
+**IMPORTANT!**: The Stove wiki instructions refer to installing UnityHook. This is **not** required for this development setup and you should skip that step.
+
 Detailed Python and Fireplace installation instructions: https://github.com/djkaty/fireplace/wiki/Detailed-Installation-Instructions
 
 Detailed Go and Stove installation instructions: https://github.com/HearthSim/stove/wiki
